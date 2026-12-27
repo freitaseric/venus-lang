@@ -44,7 +44,7 @@ jobs:
       - name: Run an example
         shell: bash
         run: |
-          echo '1 + 2 * 3 == 7 ? "yes" : "no"' > example.venus
+          echo 'print 1 + 2 * 3 == 7 ? "yes" : "no";' > example.venus
           ./venus example.venus | grep yes
 
       - name: Check that the version matches the tag
