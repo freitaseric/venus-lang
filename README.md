@@ -41,6 +41,8 @@ Or run a file:
 java -cp build/classes/java/main com.freitaseric.venus.Venus example.venus
 ```
 
+Use `--help` to see the options and `--version` to see the version.
+
 ## Status
 
 - [x] Scanner, with `//` and `/* */` comments
@@ -86,6 +88,9 @@ The AST classes in `Expr.java` are generated. To change them, edit `tools/genera
 ```bash
 python3 tools/generate_ast.py
 ```
+
+To publish a release, set the version in `build.gradle.kts`, commit, and push a tag such as `v0.2.0`. GitHub Actions
+builds an executable for each platform and attaches them to the release.
 
 ## License
 
