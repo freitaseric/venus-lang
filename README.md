@@ -23,20 +23,39 @@ yes
 
 ## Installation
 
-On macOS (Apple silicon):
+### macOS (Apple silicon)
 
 ```bash
 sudo mkdir -p /usr/local/bin
 curl -fsSL https://github.com/freitaseric/venus-lang/releases/latest/download/venus-macos-arm64.tar.gz | sudo tar -xz -C /usr/local/bin venus
 ```
 
-On Linux, use the same commands with `venus-linux-x64.tar.gz` or `venus-linux-arm64.tar.gz`. On Windows, download
-`venus-windows-x64.tar.gz` from the [latest release](https://github.com/freitaseric/venus-lang/releases/latest) and
-extract `venus.exe`.
-
 > [!NOTE]
 > The macOS executable is not signed by Apple, so macOS blocks it if you download it with a browser. The command above
 > avoids that.
+
+### Linux
+
+x64:
+
+```bash
+curl -fsSL https://github.com/freitaseric/venus-lang/releases/latest/download/venus-linux-x64.tar.gz | sudo tar -xz -C /usr/local/bin venus
+```
+
+arm64:
+
+```bash
+curl -fsSL https://github.com/freitaseric/venus-lang/releases/latest/download/venus-linux-arm64.tar.gz | sudo tar -xz -C /usr/local/bin venus
+```
+
+### Windows (x64)
+
+In PowerShell, on Windows 10 or newer:
+
+```powershell
+curl.exe -fsSLO https://github.com/freitaseric/venus-lang/releases/latest/download/venus-windows-x64.tar.gz
+tar -xzf venus-windows-x64.tar.gz -C "$env:LOCALAPPDATA\Microsoft\WindowsApps" venus.exe
+```
 
 ## Usage
 
