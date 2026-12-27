@@ -1,5 +1,6 @@
 package com.freitaseric.venus;
 
+import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.MethodSource;
 
@@ -29,7 +30,7 @@ class InterpreterTest {
     @ParameterizedTest(name = "{0}")
     @MethodSource("cases")
     void evaluates(String name) throws IOException {
-        Output output = run(CASES, name);
+        Output output = run(new Interpreter(), source(CASES, name));
 
         assertEquals(expected(CASES, name), output.out());
         assertEquals(List.of(), output.err());
@@ -39,11 +40,20 @@ class InterpreterTest {
     @ParameterizedTest(name = "{0}")
     @MethodSource("errorCases")
     void reportsRuntimeErrors(String name) throws IOException {
-        Output output = run(ERROR_CASES, name);
+        Output output = run(new Interpreter(), source(ERROR_CASES, name));
 
         assertEquals(expected(ERROR_CASES, name), output.err());
         assertEquals(List.of(), output.out());
         assertTrue(Venus.hadRuntimeError);
+    }
+
+    // The REPL keeps using the same interpreter after an error.
+    @Test
+    void leavesTheBlockScopeAfterARuntimeError() {
+        Interpreter interpreter = new Interpreter();
+        run(interpreter, "var a = 1; { var a = 2; -nil; }");
+
+        assertEquals(List.of("1"), run(interpreter, "print a;").out());
     }
 
     // Lists of lines, so that Windows line endings do not matter.
@@ -54,12 +64,15 @@ class InterpreterTest {
         return Files.readAllLines(directory.resolve(name + ".expected"));
     }
 
-    private static Output run(Path directory, String name) throws IOException {
+    private static String source(Path directory, String name) throws IOException {
+        return Files.readString(directory.resolve(name + ".venus"));
+    }
+
+    private static Output run(Interpreter interpreter, String source) {
         // Clean errors before start
         Venus.hadError = false;
         Venus.hadRuntimeError = false;
 
-        String source = Files.readString(directory.resolve(name + ".venus"));
         List<Stmt> statements = new Parser(new Scanner(source).scanTokens()).parse();
         assertFalse(Venus.hadError);
 
@@ -70,7 +83,7 @@ class InterpreterTest {
         System.setOut(new PrintStream(out, true));
         System.setErr(new PrintStream(err, true));
         try {
-            new Interpreter().interpret(statements);
+            interpreter.interpret(statements);
         } finally {
             System.setOut(originalOut);
             System.setErr(originalErr);

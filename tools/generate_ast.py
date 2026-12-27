@@ -4,9 +4,11 @@ from pathlib import Path
 
 OUTPUT_DIR = Path(__file__).resolve().parent.parent / "src/main/java/com/freitaseric/venus"
 
-EXPR = {"Binary": "Expr left, Token operator, Expr right", "Grouping": "Expr expression", "Literal": "Object value",
-        "Unary": "Token operator, Expr right", "Ternary": "Expr condition, Expr thenBranch, Expr elseBranch", }
-STMT = {"Expression": "Expr expression", "Print": "Expr expression"}
+EXPR = {"Assign": "Token name, Expr value", "Binary": "Expr left, Token operator, Expr right",
+        "Grouping": "Expr expression", "Literal": "Object value", "Unary": "Token operator, Expr right",
+        "Ternary": "Expr condition, Expr thenBranch, Expr elseBranch", "Variable": "Token name"}
+STMT = {"Block": "List<Stmt> statements", "Expression": "Expr expression", "Print": "Expr expression",
+        "Var": "Token name, Expr initializer"}
 
 
 def define_type(base, name, field_list):

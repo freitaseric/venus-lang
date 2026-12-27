@@ -1,8 +1,33 @@
 package com.freitaseric.venus;
 
-public class AstPrinter implements Expr.Visitor<String> {
-    String print(Expr expr) {
-        return expr.accept(this);
+public class AstPrinter implements Expr.Visitor<String>, Stmt.Visitor<String> {
+    String print(Stmt stmt) {
+        return stmt.accept(this);
+    }
+
+    @Override
+    public String visitBlockStmt(Stmt.Block stmt) {
+        StringBuilder sb = new StringBuilder("(block");
+        for (Stmt statement : stmt.statements) {
+            sb.append(" ").append(print(statement));
+        }
+        return sb.append(")").toString();
+    }
+
+    @Override
+    public String visitExpressionStmt(Stmt.Expression stmt) {
+        return stmt.expression.accept(this);
+    }
+
+    @Override
+    public String visitPrintStmt(Stmt.Print stmt) {
+        return parenthesize("print", stmt.expression);
+    }
+
+    @Override
+    public String visitVarStmt(Stmt.Var stmt) {
+        String name = "var " + stmt.name.lexeme();
+        return stmt.initializer == null ? parenthesize(name) : parenthesize(name, stmt.initializer);
     }
 
     @Override
@@ -29,6 +54,16 @@ public class AstPrinter implements Expr.Visitor<String> {
     @Override
     public String visitTernaryExpr(Expr.Ternary expr) {
         return parenthesize("?:", expr.condition, expr.thenBranch, expr.elseBranch);
+    }
+
+    @Override
+    public String visitVariableExpr(Expr.Variable expr) {
+        return expr.name.lexeme();
+    }
+
+    @Override
+    public String visitAssignExpr(Expr.Assign expr) {
+        return parenthesize("= " + expr.name.lexeme(), expr.value);
     }
 
     private String parenthesize(String name, Expr... exprs) {

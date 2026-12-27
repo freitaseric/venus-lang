@@ -18,19 +18,6 @@ class ParserTest {
     private static final Path CASES = Path.of("src/test/resources/parser");
     private static final Path ERROR_CASES = Path.of("src/test/resources/parser_errors");
 
-    // An expression statement prints as its expression, and "print 1;" as "(print 1.0)".
-    private static final Stmt.Visitor<String> PRINTER = new Stmt.Visitor<>() {
-        @Override
-        public String visitExpressionStmt(Stmt.Expression stmt) {
-            return new AstPrinter().print(stmt.expression);
-        }
-
-        @Override
-        public String visitPrintStmt(Stmt.Print stmt) {
-            return "(print " + new AstPrinter().print(stmt.expression) + ")";
-        }
-    };
-
     static List<String> cases() throws IOException {
         return namesIn(CASES);
     }
@@ -60,7 +47,7 @@ class ParserTest {
         List<Stmt> statements = parser.parse();
 
         assertFalse(Venus.hadError);
-        assertEquals(expected, statements.stream().map(stmt -> stmt.accept(PRINTER)).toList());
+        assertEquals(expected, statements.stream().map(new AstPrinter()::print).toList());
     }
 
     @ParameterizedTest(name = "{0}")
