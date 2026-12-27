@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""Generates src/main/java/com/freitaseric/venus/Expr.java. Usage: ./tools/generate_ast.py"""
+from pathlib import Path
+
+OUTPUT_DIR = Path(__file__).resolve().parent.parent / "src/main/java/com/freitaseric/venus"
+
+EXPR = {"Binary": "Expr left, Token operator, Expr right", "Grouping": "Expr expression", "Literal": "Object value",
+    "Unary": "Token operator, Expr right", "Ternary": "Expr condition, Expr thenBranch, Expr elseBranch", }
+
+
+def define_type(base, name, field_list):
+    fields = field_list.split(", ")
+    names = [field.split()[1] for field in fields]
+    declarations = "\n".join(f"        final {field};" for field in fields)
+    assignments = "\n".join(f"            this.{n} = {n};" for n in names)
+    return f"""
+    public static class {name} extends {base} {{
+{declarations}
+
+        {name}({field_list}) {{
+{assignments}
+        }}
+
+        @Override
+        <R> R accept(Visitor<R> visitor) {{
+            return visitor.visit{name}{base}(this);
+        }}
+    }}
+"""
+
+
+def define_ast(base, types):
+    imports = "import java.util.List;\n\n" if any("List<" in f for f in types.values()) else ""
+    visits = "\n\n".join(f"        R visit{name}{base}({name} {base.lower()});" for name in types)
+    classes = "".join(define_type(base, name, fields) for name, fields in types.items())
+    source = f"""package com.freitaseric.venus;
+
+{imports}abstract class {base} {{
+    abstract <R> R accept(Visitor<R> visitor);
+
+    interface Visitor<R> {{
+{visits}
+    }}
+{classes}}}
+"""
+    (OUTPUT_DIR / f"{base}.java").write_text(source, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    define_ast("Expr", EXPR)
