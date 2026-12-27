@@ -26,7 +26,7 @@ class ParserTest {
         return namesIn(ERROR_CASES);
     }
 
-    private static List<String> namesIn(Path directory) throws IOException {
+    static List<String> namesIn(Path directory) throws IOException {
         try (Stream<Path> files = Files.list(directory)) {
             return files.map(f -> f.getFileName().toString()).filter(f -> f.endsWith(".venus")).map(f -> f.replace(".venus", "")).sorted().toList();
         }
