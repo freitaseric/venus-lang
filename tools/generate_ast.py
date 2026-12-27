@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generates src/main/java/com/freitaseric/venus/Expr.java. Usage: ./tools/generate_ast.py"""
+"""Generates Expr.java and Stmt.java in src/main/java/com/freitaseric/venus. Usage: ./tools/generate_ast.py"""
 from pathlib import Path
 
 OUTPUT_DIR = Path(__file__).resolve().parent.parent / "src/main/java/com/freitaseric/venus"

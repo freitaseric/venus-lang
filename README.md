@@ -9,17 +9,17 @@ Venus is a work-in-progress programming language written in Java. It is my study
 
 ```c
 // example.venus
-1 + 2 * 3 == 7 ? "yes" : "no"
+print 1 + 2 * 3 == 7 ? "yes" : "no";
 ```
 
-For now, Venus evaluates a single expression and prints its value:
+For now, Venus runs a list of statements. This program prints:
 
 ```text
 yes
 ```
 
 > [!NOTE]
-> Venus has no variables or statements yet: a program is a single expression.
+> Venus has no variables yet. Statements need a `;` at the end, also in the REPL, and only `print` shows a value.
 
 ## Installation
 
@@ -81,7 +81,8 @@ Use `--help` to see the options and `--version` to see the version.
 - [x] Expression parser
 - [x] AST printing
 - [x] Expression evaluation, with runtime errors
-- [ ] Variables and statements
+- [x] `print` and expression statements
+- [ ] Variables
 - [ ] Control flow
 - [ ] Functions
 - [ ] Classes
@@ -91,9 +92,13 @@ left-hand operand, as in `* 2`.
 
 ## Grammar
 
-From lowest to highest precedence:
+Expressions go from lowest to highest precedence:
 
 ```text
+program     → statement* EOF ;
+statement   → printStmt | exprStmt ;
+printStmt   → "print" expression ";" ;
+exprStmt    → expression ";" ;
 expression  → comma ;
 comma       → conditional ( "," conditional )* ;
 conditional → equality ( "?" expression ":" conditional )? ;
@@ -124,7 +129,7 @@ Run the tests:
 
 Each test case is a pair of files in `src/test/resources`: the code in `.venus` and the expected output in `.expected`.
 
-The AST classes in `Expr.java` are generated. To change them, edit `tools/generate_ast.py` and run:
+The AST classes in `Expr.java` and `Stmt.java` are generated. To change them, edit `tools/generate_ast.py` and run:
 
 ```bash
 python3 tools/generate_ast.py
