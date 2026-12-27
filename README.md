@@ -27,7 +27,7 @@ yes
 
 ```bash
 sudo mkdir -p /usr/local/bin
-curl -fsSL https://github.com/freitaseric/venus-lang/releases/latest/download/venus-macos-arm64.tar.gz | sudo tar -xz -C /usr/local/bin venus
+curl -fsSL https://github.com/freitaseric/venus-lang/releases/latest/download/venus-macos-arm64.tar.gz | sudo tar --no-same-owner -xz -C /usr/local/bin venus
 ```
 
 > [!NOTE]
@@ -36,16 +36,18 @@ curl -fsSL https://github.com/freitaseric/venus-lang/releases/latest/download/ve
 
 ### Linux
 
+You need glibc 2.34 or newer (Ubuntu 22.04, Debian 12, Fedora 35) and zlib. Alpine is not supported.
+
 x64:
 
 ```bash
-curl -fsSL https://github.com/freitaseric/venus-lang/releases/latest/download/venus-linux-x64.tar.gz | sudo tar -xz -C /usr/local/bin venus
+curl -fsSL https://github.com/freitaseric/venus-lang/releases/latest/download/venus-linux-x64.tar.gz | sudo tar --no-same-owner -xz -C /usr/local/bin venus
 ```
 
 arm64:
 
 ```bash
-curl -fsSL https://github.com/freitaseric/venus-lang/releases/latest/download/venus-linux-arm64.tar.gz | sudo tar -xz -C /usr/local/bin venus
+curl -fsSL https://github.com/freitaseric/venus-lang/releases/latest/download/venus-linux-arm64.tar.gz | sudo tar --no-same-owner -xz -C /usr/local/bin venus
 ```
 
 ### Windows (x64)
@@ -59,7 +61,7 @@ tar -xzf venus-windows-x64.tar.gz -C "$env:LOCALAPPDATA\Microsoft\WindowsApps" v
 
 ## Usage
 
-Start the REPL (`Ctrl+D` to exit):
+Start the REPL (`Ctrl+C` to exit):
 
 ```bash
 venus
