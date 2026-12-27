@@ -10,14 +10,14 @@ Venus is a work-in-progress programming language written in Java. It is my study
 1 + 2 * 3 == 7 ? "yes" : "no"
 ```
 
-For now, Venus reads an expression and prints its syntax tree (AST):
+For now, Venus evaluates a single expression and prints its value:
 
 ```text
-(?: (== (+ 1.0 (* 2.0 3.0)) 7.0) yes no)
+yes
 ```
 
 > [!NOTE]
-> Venus does not run code yet: `1 + 2` prints `(+ 1.0 2.0)`, not `3`.
+> Venus has no variables or statements yet: a program is a single expression.
 
 ## Usage
 
@@ -46,7 +46,7 @@ java -cp build/classes/java/main com.freitaseric.venus.Venus example.venus
 - [x] Scanner, with `//` and `/* */` comments
 - [x] Expression parser
 - [x] AST printing
-- [ ] Expression evaluation
+- [x] Expression evaluation, with runtime errors
 - [ ] Variables and statements
 - [ ] Control flow
 - [ ] Functions
