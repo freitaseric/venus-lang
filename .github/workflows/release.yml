@@ -42,8 +42,9 @@ jobs:
         run: ./gradlew test
 
       # Default shell on purpose: Git Bash does not find native-image.cmd on Windows.
+      # By default, x64 executables only start on CPUs with AVX2 (about 2013 or newer).
       - name: Build the executable
-        run: native-image -cp build/classes/java/main -o venus com.freitaseric.venus.Venus
+        run: native-image ${{ endsWith(matrix.target, 'x64') && '-march=compatibility' || '' }} -cp build/classes/java/main -o venus com.freitaseric.venus.Venus
 
       - name: Run an example
         shell: bash
