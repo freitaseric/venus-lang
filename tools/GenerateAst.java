@@ -52,7 +52,7 @@ void defineVisitor(PrintWriter writer, String baseName, List<String> types) {
 void defineType(PrintWriter writer, String baseName, String className, String fieldList) {
     String[] fields = fieldList.split(", ");
 
-    writer.println("    static class " + className + " extends " + baseName + " {");
+    writer.println("    public static class " + className + " extends " + baseName + " {");
 
     // Fields.
     for (String field : fields) {
