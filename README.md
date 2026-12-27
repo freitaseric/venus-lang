@@ -21,26 +21,35 @@ yes
 > [!NOTE]
 > Venus has no variables or statements yet: a program is a single expression.
 
-## Usage
+## Installation
 
-You need JDK 25 or newer. Clone the repository and build it:
+On macOS (Apple silicon):
 
 ```bash
-git clone https://github.com/freitaseric/venus-lang.git
-cd venus-lang
-./gradlew classes
+sudo mkdir -p /usr/local/bin
+curl -fsSL https://github.com/freitaseric/venus-lang/releases/latest/download/venus-macos-arm64.tar.gz | sudo tar -xz -C /usr/local/bin venus
 ```
+
+On Linux, use the same commands with `venus-linux-x64.tar.gz` or `venus-linux-arm64.tar.gz`. On Windows, download
+`venus-windows-x64.tar.gz` from the [latest release](https://github.com/freitaseric/venus-lang/releases/latest) and
+extract `venus.exe`.
+
+> [!NOTE]
+> The macOS executable is not signed by Apple, so macOS blocks it if you download it with a browser. The command above
+> avoids that.
+
+## Usage
 
 Start the REPL (`Ctrl+D` to exit):
 
 ```bash
-java -cp build/classes/java/main com.freitaseric.venus.Venus
+venus
 ```
 
 Or run a file:
 
 ```bash
-java -cp build/classes/java/main com.freitaseric.venus.Venus example.venus
+venus example.venus
 ```
 
 Use `--help` to see the options and `--version` to see the version.
@@ -76,6 +85,15 @@ primary     → NUMBER | STRING | "true" | "false" | "nil" | "(" expression ")" 
 ```
 
 ## Development
+
+You need JDK 25 or newer. Clone the repository, build it and start the REPL:
+
+```bash
+git clone https://github.com/freitaseric/venus-lang.git
+cd venus-lang
+./gradlew classes
+java -cp build/classes/java/main com.freitaseric.venus.Venus
+```
 
 Run the tests:
 
