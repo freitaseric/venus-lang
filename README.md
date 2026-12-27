@@ -9,17 +9,21 @@ Venus is a work-in-progress programming language written in Java. It is my study
 
 ```c
 // example.venus
-print 1 + 2 * 3 == 7 ? "yes" : "no";
+var answer = 1 + 2 * 3;
+{
+  var answer = "hidden";
+}
+print answer == 7 ? "yes" : "no";
 ```
 
-For now, Venus runs a list of statements. This program prints:
+This program prints:
 
 ```text
 yes
 ```
 
 > [!NOTE]
-> Venus has no variables yet. Statements need a `;` at the end, also in the REPL, and only `print` shows a value.
+> Venus has no control flow or functions yet.
 
 ## Installation
 
@@ -67,6 +71,13 @@ Start the REPL (`Ctrl+C` to exit):
 venus
 ```
 
+Type an expression without `;` to see its value:
+
+```text
+> 1 + 2
+3
+```
+
 Or run a file:
 
 ```bash
@@ -82,7 +93,7 @@ Use `--help` to see the options and `--version` to see the version.
 - [x] AST printing
 - [x] Expression evaluation, with runtime errors
 - [x] `print` and expression statements
-- [ ] Variables
+- [x] Variables, assignment and block scopes
 - [ ] Control flow
 - [ ] Functions
 - [ ] Classes
@@ -95,19 +106,23 @@ left-hand operand, as in `* 2`.
 Expressions go from lowest to highest precedence:
 
 ```text
-program     → statement* EOF ;
-statement   → printStmt | exprStmt ;
+program     → declaration* EOF ;
+declaration → varDecl | statement ;
+varDecl     → "var" IDENTIFIER ( "=" expression )? ";" ;
+statement   → printStmt | block | exprStmt ;
+block       → "{" declaration* "}" ;
 printStmt   → "print" expression ";" ;
 exprStmt    → expression ";" ;
 expression  → comma ;
-comma       → conditional ( "," conditional )* ;
+comma       → assignment ( "," assignment )* ;
+assignment  → IDENTIFIER "=" assignment | conditional ;
 conditional → equality ( "?" expression ":" conditional )? ;
 equality    → comparison ( ( "!=" | "==" ) comparison )* ;
 comparison  → term ( ( ">" | ">=" | "<" | "<=" ) term )* ;
 term        → factor ( ( "-" | "+" ) factor )* ;
 factor      → unary ( ( "/" | "*" ) unary )* ;
 unary       → ( "!" | "-" | "+" ) unary | primary ;
-primary     → NUMBER | STRING | "true" | "false" | "nil" | "(" expression ")" ;
+primary     → NUMBER | STRING | IDENTIFIER | "true" | "false" | "nil" | "(" expression ")" ;
 ```
 
 ## Development
