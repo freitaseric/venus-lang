@@ -1,0 +1,4 @@
+// comentário de linha
+1 + /* comentário
+de bloco */ 2
+    * 3
