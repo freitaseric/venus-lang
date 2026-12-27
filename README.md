@@ -2,6 +2,8 @@
   <img src="assets/logo-wordmark.svg" alt="Venus" width="420">
 </h1>
 
+[![Release](https://img.shields.io/github/v/release/freitaseric/venus-lang?include_prereleases)](https://github.com/freitaseric/venus-lang/releases)
+
 Venus is a work-in-progress programming language written in Java. It is my study project for the book
 [_Crafting Interpreters_](https://craftinginterpreters.com/) by Robert Nystrom, and it starts from the Lox language.
 
