@@ -18,6 +18,10 @@ jobs:
         include:
           - target: macos-arm64
             os: macos-latest
+          # 25.0.1 is the last GraalVM Community release for Intel Macs.
+          - target: macos-x64
+            os: macos-15-intel
+            java: "25.0.1"
           - target: windows-x64
             os: windows-latest
           # Not ubuntu-latest: linking against an older glibc lets the executable run on more distros.
@@ -30,7 +34,7 @@ jobs:
 
       - uses: graalvm/setup-graalvm@v1
         with:
-          java-version: "25"
+          java-version: ${{ matrix.java || '25' }}
           distribution: graalvm-community
           cache: gradle
 
