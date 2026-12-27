@@ -3,7 +3,7 @@
   <!-- V -->
   <path fill="#E63D4E" d="M140 198H275L331.1 304.5A196 196 0 0 0 471.9 571.9L512 648V884Z"/>
   <path fill="#8A1246" d="M884 198H749L692.9 304.5A196 196 0 0 1 552.1 571.9L512 648V884Z"/>
-  <!-- planeta: mesmo desenho de file-icon.svg -->
+  <!-- planet: same drawing as file-icon.svg -->
   <g transform="translate(512 380) scale(.2655) translate(-966 -966)">
     <clipPath id="disc"><circle cx="966" cy="966" r="644"/></clipPath>
     <g clip-path="url(#disc)">
@@ -11,7 +11,7 @@
       <path fill="#FFD877" d="M250 640L393 670C465 696 535 696 600 728C662 758 700 826 760 826C832 826 850 722 915 657C975 597 1075 578 1150 520C1192 487 1228 442 1254 390L1300 290H1700V1700H250Z"/>
       <path fill="#FF9A3D" d="M250 865L326 895C415 934 505 930 590 972C670 1012 720 1101 803 1101C910 1101 930 968 1015 883C1085 813 1195 780 1280 712C1335 668 1380 608 1412 533L1450 440H1700V1700H250Z"/>
       <path fill="#E63D4E" d="M250 1145L356 1175C440 1202 520 1203 600 1240C690 1282 750 1371 848 1371C980 1371 1015 1230 1110 1135C1185 1060 1295 1035 1380 975C1425 943 1460 907 1489 863L1560 760H1700V1700H250Z"/>
-      <!-- sombra: o que sobra do disco fora do círculo iluminado -->
+      <!-- shadow: the part of the disc outside the lit circle -->
       <path fill="#8A1246" fill-rule="evenodd" d="M306 306H1626V1626H306ZM188 840a650 650 0 1 0 1300 0a650 650 0 1 0 -1300 0Z"/>
     </g>
   </g>

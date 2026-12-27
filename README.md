@@ -2,26 +2,26 @@
   <img src="assets/logo-wordmark.svg" alt="Venus" width="420">
 </h1>
 
-Venus é uma linguagem de programação em construção, escrita em Java. É meu projeto de estudo do livro
-[_Crafting Interpreters_](https://craftinginterpreters.com/), de Robert Nystrom, e parte da linguagem Lox.
+Venus is a work-in-progress programming language written in Java. It is my study project for the book
+[_Crafting Interpreters_](https://craftinginterpreters.com/) by Robert Nystrom, and it starts from the Lox language.
 
 ```c
-// exemplo.venus
-1 + 2 * 3 == 7 ? "sim" : "não"
+// example.venus
+1 + 2 * 3 == 7 ? "yes" : "no"
 ```
 
-Por enquanto, o Venus lê uma expressão e mostra a árvore sintática (AST) dela:
+For now, Venus reads an expression and prints its syntax tree (AST):
 
 ```text
-(?: (== (+ 1.0 (* 2.0 3.0)) 7.0) sim não)
+(?: (== (+ 1.0 (* 2.0 3.0)) 7.0) yes no)
 ```
 
 > [!NOTE]
-> O Venus ainda não executa código: `1 + 2` mostra `(+ 1.0 2.0)`, não `3`.
+> Venus does not run code yet: `1 + 2` prints `(+ 1.0 2.0)`, not `3`.
 
-## Como usar
+## Usage
 
-Você precisa do JDK 25 ou mais recente. Clone o repositório e compile:
+You need JDK 25 or newer. Clone the repository and build it:
 
 ```bash
 git clone https://github.com/freitaseric/venus-lang.git
@@ -29,35 +29,35 @@ cd venus-lang
 ./gradlew classes
 ```
 
-Abra o REPL (`Ctrl+D` para sair):
+Start the REPL (`Ctrl+D` to exit):
 
 ```bash
 java -cp build/classes/java/main com.freitaseric.venus.Venus
 ```
 
-Ou passe um arquivo:
+Or run a file:
 
 ```bash
-java -cp build/classes/java/main com.freitaseric.venus.Venus exemplo.venus
+java -cp build/classes/java/main com.freitaseric.venus.Venus example.venus
 ```
 
-## O que já funciona
+## Status
 
-- [x] Scanner, com comentários `//` e `/* */`
-- [x] Parser de expressões
-- [x] Impressão da AST
-- [ ] Avaliação de expressões
-- [ ] Variáveis e comandos
-- [ ] Controle de fluxo
-- [ ] Funções
+- [x] Scanner, with `//` and `/* */` comments
+- [x] Expression parser
+- [x] AST printing
+- [ ] Expression evaluation
+- [ ] Variables and statements
+- [ ] Control flow
+- [ ] Functions
 - [ ] Classes
 
-Além do Lox do livro, o parser aceita o operador vírgula, o ternário `?:` e o `+` unário. Ele também avisa quando
-falta o operando à esquerda, como em `* 2`.
+Beyond the book's Lox, the parser accepts the comma operator, the `?:` ternary and unary `+`. It also reports a missing
+left-hand operand, as in `* 2`.
 
-## Gramática
+## Grammar
 
-Da menor para a maior precedência:
+From lowest to highest precedence:
 
 ```text
 expression  → comma ;
@@ -71,22 +71,22 @@ unary       → ( "!" | "-" | "+" ) unary | primary ;
 primary     → NUMBER | STRING | "true" | "false" | "nil" | "(" expression ")" ;
 ```
 
-## Desenvolvimento
+## Development
 
-Rode os testes:
+Run the tests:
 
 ```bash
 ./gradlew test
 ```
 
-Cada caso de teste é um par de arquivos em `src/test/resources`: o código em `.venus` e a saída esperada em `.expected`.
+Each test case is a pair of files in `src/test/resources`: the code in `.venus` and the expected output in `.expected`.
 
-As classes da AST em `Expr.java` são geradas. Para mudá-las, edite `tools/generate_ast.py` e rode:
+The AST classes in `Expr.java` are generated. To change them, edit `tools/generate_ast.py` and run:
 
 ```bash
 python3 tools/generate_ast.py
 ```
 
-## Licença
+## License
 
-[MIT](LICENSE). Parte do código vem do livro _Crafting Interpreters_, de Robert Nystrom, também sob MIT.
+[MIT](LICENSE). Part of the code comes from the book _Crafting Interpreters_ by Robert Nystrom, also under MIT.
