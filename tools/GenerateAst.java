@@ -22,6 +22,8 @@ void defineAst(String outputDir, List<String> types) throws IOException {
         String fields = type.split(":")[1].trim();
         defineType(writer, className, fields);
     }
+    writer.println();
+    writer.println("\tabstract <R> R accept(Visitor<R> visitor);");
     writer.println("}");
     writer.close();
 }
@@ -56,7 +58,6 @@ void defineVisitor(PrintWriter writer, List<String> types) throws IOException {
     for (String type : types) {
         String typeName = type.split(":")[0].trim();
         writer.println("\t\tR visit" + typeName + "Expr(" + typeName + " expr);");
-
     }
 
     writer.println("\t}");
