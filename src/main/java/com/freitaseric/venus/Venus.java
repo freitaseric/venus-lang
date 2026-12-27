@@ -30,7 +30,7 @@ public class Venus {
     }
 
     private static void runPrompt() throws IOException {
-        IO.println("Venusc REPL (Pres Ctrl + C to exit)");
+        IO.println("Venus REPL (Press Ctrl + C to exit)");
         for (; ; ) {
             String line = IO.readln("> ");
             if (line == null) break;
