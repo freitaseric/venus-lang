@@ -49,7 +49,7 @@ public class Venus {
             System.exit(66);
             return;
         }
-        run(new String(bytes, Charset.defaultCharset()));
+        run(new String(bytes, Charset.defaultCharset()), false);
         if (hadError) System.exit(65);
         if (hadRuntimeError) System.exit(70);
     }
@@ -59,15 +59,15 @@ public class Venus {
         for (; ; ) {
             String line = IO.readln("> ");
             if (line == null) break;
-            run(line);
+            run(line, true);
             hadError = false;
         }
     }
 
-    private static void run(String source) {
+    private static void run(String source, boolean repl) {
         Scanner scanner = new Scanner(source);
         List<Token> tokens = scanner.scanTokens();
-        Parser parser = new Parser(tokens);
+        Parser parser = new Parser(tokens, repl);
         List<Stmt> statements = parser.parse();
 
         if (hadError) return;

@@ -7,10 +7,17 @@ import static com.freitaseric.venus.TokenType.*;
 
 class Parser {
     private final List<Token> tokens;
+    private final boolean repl;
     private int current = 0;
 
     Parser(List<Token> tokens) {
         this.tokens = tokens;
+        this.repl = false;
+    }
+
+    Parser(List<Token> tokens, boolean repl) {
+        this.tokens = tokens;
+        this.repl = repl;
     }
 
     List<Stmt> parse() {
@@ -71,6 +78,7 @@ class Parser {
 
     private Stmt expressionStatement() {
         Expr expr = expression();
+        if (repl && isAtEnd()) return new Stmt.Print(expr);
         consume(SEMICOLON, "Expect ';' after expression.");
         return new Stmt.Expression(expr);
     }
