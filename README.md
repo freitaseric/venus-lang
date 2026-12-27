@@ -27,16 +27,25 @@ yes
 
 ## Installation
 
-### macOS (Apple silicon)
+### macOS
+
+Apple silicon:
 
 ```bash
 sudo mkdir -p /usr/local/bin
 curl -fsSL https://github.com/freitaseric/venus-lang/releases/latest/download/venus-macos-arm64.tar.gz | sudo tar --no-same-owner -xz -C /usr/local/bin venus
 ```
 
+Intel:
+
+```bash
+sudo mkdir -p /usr/local/bin
+curl -fsSL https://github.com/freitaseric/venus-lang/releases/latest/download/venus-macos-x64.tar.gz | sudo tar --no-same-owner -xz -C /usr/local/bin venus
+```
+
 > [!NOTE]
-> The macOS executable is not signed by Apple, so macOS blocks it if you download it with a browser. The command above
-> avoids that.
+> The macOS executables are not signed by Apple, so macOS blocks them if you download them with a browser. The commands
+> above avoid that.
 
 ### Linux
 
