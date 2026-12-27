@@ -1,0 +1,3 @@
+Error at ';': Expect expression.
+Error at ';': Expect ')' after expression.
+Error at 'print': Expect ';' after expression.

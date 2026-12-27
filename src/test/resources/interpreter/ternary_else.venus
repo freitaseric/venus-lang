@@ -1,1 +1,1 @@
-1 > 2 ? "yes" : "no"
+print 1 > 2 ? "yes" : "no";

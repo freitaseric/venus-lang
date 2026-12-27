@@ -1,1 +1,1 @@
-"ab" + "cd"
+print "ab" + "cd";

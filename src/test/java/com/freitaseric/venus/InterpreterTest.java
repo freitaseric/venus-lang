@@ -60,7 +60,7 @@ class InterpreterTest {
         Venus.hadRuntimeError = false;
 
         String source = Files.readString(directory.resolve(name + ".venus"));
-        Expr expression = new Parser(new Scanner(source).scanTokens()).parse();
+        List<Stmt> statements = new Parser(new Scanner(source).scanTokens()).parse();
         assertFalse(Venus.hadError);
 
         PrintStream originalOut = System.out;
@@ -70,7 +70,7 @@ class InterpreterTest {
         System.setOut(new PrintStream(out, true));
         System.setErr(new PrintStream(err, true));
         try {
-            new Interpreter().interpret(expression);
+            new Interpreter().interpret(statements);
         } finally {
             System.setOut(originalOut);
             System.setErr(originalErr);

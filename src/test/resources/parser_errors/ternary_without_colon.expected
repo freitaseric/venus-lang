@@ -1,1 +1,1 @@
-Error at end: Expect ':' after then branch of conditional expression.
+Error at ';': Expect ':' after then branch of conditional expression.

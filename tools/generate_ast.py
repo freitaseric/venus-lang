@@ -5,7 +5,8 @@ from pathlib import Path
 OUTPUT_DIR = Path(__file__).resolve().parent.parent / "src/main/java/com/freitaseric/venus"
 
 EXPR = {"Binary": "Expr left, Token operator, Expr right", "Grouping": "Expr expression", "Literal": "Object value",
-    "Unary": "Token operator, Expr right", "Ternary": "Expr condition, Expr thenBranch, Expr elseBranch", }
+        "Unary": "Token operator, Expr right", "Ternary": "Expr condition, Expr thenBranch, Expr elseBranch", }
+STMT = {"Expression": "Expr expression", "Print": "Expr expression"}
 
 
 def define_type(base, name, field_list):
@@ -48,3 +49,4 @@ def define_ast(base, types):
 
 if __name__ == "__main__":
     define_ast("Expr", EXPR)
+    define_ast("Stmt", STMT)
