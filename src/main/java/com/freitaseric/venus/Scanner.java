@@ -151,11 +151,7 @@ public class Scanner {
 
         advance();
 
-        String value = source.substring(start + 1, current - 1);
-        value = value.replaceAll("\\\\", "\\\\\\\\");
-        value = value.replaceAll("\"", "\\\\\"");
-        value = value.replaceAll("\n", "\\\\\n");
-        addToken(STRING, value);
+        addToken(STRING, source.substring(start + 1, current - 1));
     }
 
     private void number() {
