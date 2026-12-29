@@ -23,7 +23,7 @@ yes
 ```
 
 > [!NOTE]
-> Venus has no control flow or functions yet.
+> Venus has no loops or functions yet.
 
 ## Installation
 
@@ -118,7 +118,8 @@ Expressions go from lowest to highest precedence:
 program     → declaration* EOF ;
 declaration → varDecl | statement ;
 varDecl     → "var" IDENTIFIER ( "=" expression )? ";" ;
-statement   → printStmt | block | exprStmt ;
+statement   → ifStmt | printStmt | block | exprStmt ;
+ifStmt      → "if" "(" expression ")" statement ( "else" statement )? ;
 block       → "{" declaration* "}" ;
 printStmt   → "print" expression ";" ;
 exprStmt    → expression ";" ;

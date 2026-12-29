@@ -20,6 +20,19 @@ public class AstPrinter implements Expr.Visitor<String>, Stmt.Visitor<String> {
     }
 
     @Override
+    public String visitIfStmt(Stmt.If stmt) {
+        StringBuilder sb = new StringBuilder("(if ");
+        sb.append(stmt.condition.accept(this));
+        sb.append(" ").append(print(stmt.thenBranch));
+
+        if (stmt.elseBranch != null) {
+            sb.append(" ").append(print(stmt.elseBranch));
+        }
+
+        return sb.append(")").toString();
+    }
+
+    @Override
     public String visitPrintStmt(Stmt.Print stmt) {
         return parenthesize("print", stmt.expression);
     }

@@ -20,6 +20,7 @@ class Parser {
         this.repl = repl;
     }
 
+    // program → declaration* EOF ;
     List<Stmt> parse() {
         List<Stmt> statements = new ArrayList<>();
         while (!isAtEnd()) {
@@ -29,6 +30,7 @@ class Parser {
         return statements;
     }
 
+    // declaration → varDecl | statement ;
     private Stmt declaration() {
         try {
             if (match(VAR)) return varDeclaration();
@@ -40,6 +42,7 @@ class Parser {
         }
     }
 
+    // varDecl → "var" IDENTIFIER ( "=" expression )? ";" ;
     private Stmt varDeclaration() {
         Token name = consume(IDENTIFIER, "Expect variable name.");
 
@@ -52,19 +55,38 @@ class Parser {
         return new Stmt.Var(name, initializer);
     }
 
+    // statement → ifStmt | printStmt | block | exprStmt ;
     private Stmt statement() {
+        if (match(IF)) return ifStatement();
         if (match(PRINT)) return printStatement();
         if (match(LEFT_BRACE)) return new Stmt.Block(block());
 
         return expressionStatement();
     }
 
+    // ifStmt → "if" "(" expression ")" statement ( "else" statement )? ;
+    private Stmt ifStatement() {
+        consume(LEFT_PAREN, "Expect '(' after if.");
+        Expr condition = expression();
+        consume(RIGHT_PAREN, "Expect ')' after if condition.");
+
+        Stmt thenBranch = statement();
+        Stmt elseBranch = null;
+        if (match(ELSE)) {
+            elseBranch = statement();
+        }
+
+        return new Stmt.If(condition, thenBranch, elseBranch);
+    }
+
+    // printStmt → "print" expression ";" ;
     private Stmt printStatement() {
         Expr value = expression();
         consume(SEMICOLON, "Expect ';' after value.");
         return new Stmt.Print(value);
     }
 
+    // block → "{" declaration* "}" ;
     private List<Stmt> block() {
         List<Stmt> statements = new ArrayList<>();
 
@@ -76,6 +98,7 @@ class Parser {
         return statements;
     }
 
+    // exprStmt → expression ";" ;
     private Stmt expressionStatement() {
         Expr expr = expression();
         if (repl && isAtEnd()) return new Stmt.Print(expr);

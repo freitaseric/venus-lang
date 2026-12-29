@@ -7,7 +7,8 @@ OUTPUT_DIR = Path(__file__).resolve().parent.parent / "src/main/java/com/freitas
 EXPR = {"Assign": "Token name, Expr value", "Binary": "Expr left, Token operator, Expr right",
         "Grouping": "Expr expression", "Literal": "Object value", "Unary": "Token operator, Expr right",
         "Ternary": "Expr condition, Expr thenBranch, Expr elseBranch", "Variable": "Token name"}
-STMT = {"Block": "List<Stmt> statements", "Expression": "Expr expression", "Print": "Expr expression",
+STMT = {"Block": "List<Stmt> statements", "Expression": "Expr expression",
+        "If": "Expr condition, Stmt thenBranch, Stmt elseBranch", "Print": "Expr expression",
         "Var": "Token name, Expr initializer"}
 
 
