@@ -5,7 +5,8 @@ from pathlib import Path
 OUTPUT_DIR = Path(__file__).resolve().parent.parent / "src/main/java/com/freitaseric/venus"
 
 EXPR = {"Assign": "Token name, Expr value", "Binary": "Expr left, Token operator, Expr right",
-        "Grouping": "Expr expression", "Literal": "Object value", "Logical": "Expr left, Token operator, Expr right",
+        "Call": "Expr callee, Token paren, List<Expr> arguments", "Grouping": "Expr expression",
+        "Literal": "Object value", "Logical": "Expr left, Token operator, Expr right",
         "Unary": "Token operator, Expr right", "Ternary": "Expr condition, Expr thenBranch, Expr elseBranch",
         "Variable": "Token name"}
 STMT = {"Block": "List<Stmt> statements", "Expression": "Expr expression",

@@ -59,6 +59,15 @@ public class AstPrinter implements Expr.Visitor<String>, Stmt.Visitor<String> {
     }
 
     @Override
+    public String visitCallExpr(Expr.Call expr) {
+        StringBuilder sb = new StringBuilder("(call ").append(expr.callee.accept(this));
+        for (Expr argument : expr.arguments) {
+            sb.append(" ").append(argument.accept(this));
+        }
+        return sb.append(")").toString();
+    }
+
+    @Override
     public String visitGroupingExpr(Expr.Grouping expr) {
         return parenthesize("group", expr.expression);
     }

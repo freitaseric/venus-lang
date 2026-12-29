@@ -1,0 +1,3 @@
+var now = clock;
+print now;
+print now() > 0;
