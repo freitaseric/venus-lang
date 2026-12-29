@@ -16,6 +16,8 @@ abstract class Stmt {
 
         R visitVarStmt(Var stmt);
 
+        R visitBreakStmt(Break stmt);
+
         R visitWhileStmt(While stmt);
     }
 
@@ -87,6 +89,19 @@ abstract class Stmt {
         @Override
         <R> R accept(Visitor<R> visitor) {
             return visitor.visitVarStmt(this);
+        }
+    }
+
+    public static class Break extends Stmt {
+        final Token keyword;
+
+        Break(Token keyword) {
+            this.keyword = keyword;
+        }
+
+        @Override
+        <R> R accept(Visitor<R> visitor) {
+            return visitor.visitBreakStmt(this);
         }
     }
 

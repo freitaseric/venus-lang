@@ -9,6 +9,7 @@ import static com.freitaseric.venus.TokenType.*;
 class Parser {
     private final List<Token> tokens;
     private final boolean repl;
+    private int loopDepth = 0;
     private int current = 0;
 
     Parser(List<Token> tokens) {
@@ -62,6 +63,7 @@ class Parser {
         if (match(IF)) return ifStatement();
         if (match(PRINT)) return printStatement();
         if (match(WHILE)) return whileStatement();
+        if (match(BREAK)) return breakStatement();
         if (match(LEFT_BRACE)) return new Stmt.Block(block());
 
         return expressionStatement();
@@ -92,7 +94,13 @@ class Parser {
         }
         consume(RIGHT_PAREN, "Expect ')' after for clauses.");
 
-        Stmt body = statement();
+        Stmt body;
+        try {
+            this.loopDepth++;
+            body = statement();
+        } finally {
+            this.loopDepth--;
+        }
 
         if (increment != null) {
             body = new Stmt.Block(Arrays.asList(body, new Stmt.Expression(increment)));
@@ -135,9 +143,23 @@ class Parser {
         consume(LEFT_PAREN, "Expect '(' after while.");
         Expr condition = expression();
         consume(RIGHT_PAREN, "Expect ')' after while condition.");
-        Stmt body = statement();
+        Stmt body;
+        try {
+            this.loopDepth++;
+            body = statement();
+        } finally {
+            this.loopDepth--;
+        }
+
 
         return new Stmt.While(condition, body);
+    }
+
+    private Stmt breakStatement() {
+        Token keyword = previous();
+        if (loopDepth < 1) Venus.error(keyword, "Can't use 'break' outside of a loop.");
+        consume(SEMICOLON, "Expect ';' after break.");
+        return new Stmt.Break(keyword);
     }
 
     // block → "{" declaration* "}" ;

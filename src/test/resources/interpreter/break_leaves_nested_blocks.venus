@@ -1,0 +1,10 @@
+for (var i = 0; i < 3; i = i + 1) {
+  {
+    if (true) {
+      break;
+    }
+    print "inner";
+  }
+  print "outer";
+}
+print "end";

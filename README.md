@@ -107,7 +107,7 @@ Use `--help` to see the options and `--version` to see the version.
 - [ ] Functions
 - [ ] Classes
 
-Beyond the book's Lox, the parser accepts the comma operator, the `?:` ternary and unary `+`. It also reports a missing
+Beyond the book's Lox, Venus has `break`, the comma operator, the `?:` ternary and unary `+`. It also reports a missing
 left-hand operand, as in `* 2`.
 
 ## Grammar
@@ -118,10 +118,11 @@ Expressions go from lowest to highest precedence:
 program     → declaration* EOF ;
 declaration → varDecl | statement ;
 varDecl     → "var" IDENTIFIER ( "=" expression )? ";" ;
-statement   → forStmt | ifStmt | printStmt | whileStmt | block | exprStmt ;
+statement   → forStmt | ifStmt | printStmt | whileStmt | breakStmt | block | exprStmt ;
 forStmt     → "for" "(" ( varDecl | exprStmt | ";" ) expression? ";" expression? ")" statement ;
 ifStmt      → "if" "(" expression ")" statement ( "else" statement )? ;
 whileStmt   → "while" "(" expression ")" statement ;
+breakStmt   → "break" ";" ;
 block       → "{" declaration* "}" ;
 printStmt   → "print" expression ";" ;
 exprStmt    → expression ";" ;
