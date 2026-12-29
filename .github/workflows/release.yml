@@ -52,6 +52,14 @@ jobs:
           echo 'print 1 + 2 * 3 == 7 ? "yes" : "no";' > example.venus
           ./venus example.venus | grep yes
 
+      # The jar is the same on every platform, so only one of them builds it.
+      - name: Build the jar
+        if: matrix.target == 'linux-x64'
+        run: |
+          ./gradlew jar
+          cp build/libs/Venus-*.jar venus.jar
+          java -jar venus.jar example.venus | grep yes
+
       - name: Check that the version matches the tag
         if: github.ref_type == 'tag'
         shell: bash
@@ -68,7 +76,9 @@ jobs:
       - uses: actions/upload-artifact@v7
         with:
           name: venus-${{ matrix.target }}
-          path: venus-${{ matrix.target }}.tar.gz
+          path: |
+            venus-${{ matrix.target }}.tar.gz
+            venus.jar
           if-no-files-found: error
 
   release:
@@ -97,4 +107,4 @@ jobs:
             echo
             echo "**Full Changelog**: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/$previous...$GITHUB_REF_NAME"
           } > "$RUNNER_TEMP/notes.md"
-          gh release create "$GITHUB_REF_NAME" venus-*.tar.gz --verify-tag --notes-file "$RUNNER_TEMP/notes.md"
+          gh release create "$GITHUB_REF_NAME" venus-*.tar.gz venus.jar --verify-tag --notes-file "$RUNNER_TEMP/notes.md"

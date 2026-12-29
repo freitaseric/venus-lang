@@ -8,8 +8,8 @@ The examples use `0.3.0`. Replace it with your version.
 ## How it works
 
 - The version lives only in `build.gradle.kts`. During development it ends in `-SNAPSHOT`.
-- Pushing a `v*` tag starts `.github/workflows/release.yml`. It tests and builds an executable for each platform, checks
-  that `venus --version` matches the tag, and publishes the release on GitHub.
+- Pushing a `v*` tag starts `.github/workflows/release.yml`. It tests and builds an executable for each platform and
+  one jar for all of them, checks that `venus --version` matches the tag, and publishes the release on GitHub.
 - The release notes are the commit titles since the previous tag, except `chore: release ...`. Check the titles before
   you push: they become public as written.
 - The install commands in `README.md` always download the latest release.
@@ -61,7 +61,8 @@ git log --reverse --format='- %s' "$(git describe --tags --abbrev=0 --match 'v*'
    gh run watch <run-id> --exit-status
    ```
 
-7. Check that the release has the notes and five `.tar.gz` files (macOS and Linux for arm64 and x64, and Windows x64):
+7. Check that the release has the notes, `venus.jar` and five `.tar.gz` files (macOS and Linux for arm64 and x64, and
+   Windows x64):
 
    ```bash
    gh release view v0.3.0
