@@ -1,0 +1,2 @@
+fun f() { print; }
+return 1;

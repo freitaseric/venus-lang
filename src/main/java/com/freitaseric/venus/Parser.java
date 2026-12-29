@@ -10,6 +10,7 @@ class Parser {
     private final List<Token> tokens;
     private final boolean repl;
     private int loopDepth = 0;
+    private int functionDepth = 0;
     private int current = 0;
 
     Parser(List<Token> tokens) {
@@ -32,7 +33,7 @@ class Parser {
         return statements;
     }
 
-    // declaration → varDecl | statement ;
+    // declaration → funDecl | varDecl | statement ;
     private Stmt declaration() {
         try {
             if (match(FUN)) return function("function");
@@ -45,6 +46,9 @@ class Parser {
         }
     }
 
+    // funDecl → "fun" function ;
+    // function → IDENTIFIER "(" parameters? ")" block ;
+    // parameters → IDENTIFIER ( "," IDENTIFIER )* ;
     private Stmt.Function function(String kind) {
         Token name = consume(IDENTIFIER, "Expect " + kind + " name.");
         consume(LEFT_PAREN, "Expect '(' after " + kind + " name.");
@@ -61,7 +65,17 @@ class Parser {
         consume(RIGHT_PAREN, "Expect ')' after parameters.");
 
         consume(LEFT_BRACE, "Expect '{' before " + kind + " body.");
-        List<Stmt> body = block();
+
+        int previousLoopDepth = this.loopDepth;
+        List<Stmt> body;
+        try {
+            this.functionDepth++;
+            this.loopDepth = 0;
+            body = block();
+        } finally {
+            this.functionDepth--;
+            this.loopDepth = previousLoopDepth;
+        }
         return new Stmt.Function(name, parameters, body);
     }
 
@@ -78,11 +92,12 @@ class Parser {
         return new Stmt.Var(name, initializer);
     }
 
-    // statement → forStmt | ifStmt | printStmt | whileStmt | block | exprStmt ;
+    // statement → forStmt | ifStmt | printStmt | returnStmt | whileStmt | breakStmt | block | exprStmt ;
     private Stmt statement() {
         if (match(FOR)) return forStatement();
         if (match(IF)) return ifStatement();
         if (match(PRINT)) return printStatement();
+        if (match(RETURN)) return returnStatement();
         if (match(WHILE)) return whileStatement();
         if (match(BREAK)) return breakStatement();
         if (match(LEFT_BRACE)) return new Stmt.Block(block());
@@ -159,6 +174,21 @@ class Parser {
         return new Stmt.Print(value);
     }
 
+    // returnStmt → "return" expression? ";" ;
+    private Stmt returnStatement() {
+        Token keyword = previous();
+
+        if (functionDepth < 1) Venus.error(keyword, "Can't use 'return' outside of a function.");
+
+        Expr value = null;
+        if (!check(SEMICOLON)) {
+            value = expression();
+        }
+
+        consume(SEMICOLON, "Expect ';' after return value.");
+        return new Stmt.Return(keyword, value);
+    }
+
     // whileStmt → "while" "(" expression ")" statement ;
     private Stmt whileStatement() {
         consume(LEFT_PAREN, "Expect '(' after while.");
@@ -176,6 +206,7 @@ class Parser {
         return new Stmt.While(condition, body);
     }
 
+    // breakStmt → "break" ";" ;
     private Stmt breakStatement() {
         Token keyword = previous();
         if (loopDepth < 1) Venus.error(keyword, "Can't use 'break' outside of a loop.");

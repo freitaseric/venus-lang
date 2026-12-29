@@ -1,0 +1,11 @@
+var i = "outer";
+fun f() {
+  for (var i = 0;; i = i + 1) {
+    while (true) {
+      if (i == 3) { return i; }
+      break;
+    }
+  }
+}
+print f();
+print i;

@@ -1,0 +1,9 @@
+while (true) {
+  fun f() {
+    while (true) break;
+    print "f";
+  }
+  f();
+  break;
+}
+print "end";

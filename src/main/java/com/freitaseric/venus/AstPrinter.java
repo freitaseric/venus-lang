@@ -48,6 +48,11 @@ public class AstPrinter implements Expr.Visitor<String>, Stmt.Visitor<String> {
     }
 
     @Override
+    public String visitReturnStmt(Stmt.Return stmt) {
+        return stmt.value == null ? parenthesize("return") : parenthesize("return", stmt.value);
+    }
+
+    @Override
     public String visitVarStmt(Stmt.Var stmt) {
         String name = "var " + stmt.name.lexeme();
         return stmt.initializer == null ? parenthesize(name) : parenthesize(name, stmt.initializer);

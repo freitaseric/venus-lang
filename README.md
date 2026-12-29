@@ -23,7 +23,7 @@ yes
 ```
 
 > [!NOTE]
-> Functions are in progress: they have no `return` or closures yet. Venus has no classes yet.
+> Venus has no classes yet.
 
 ## Installation
 
@@ -104,7 +104,7 @@ Use `--help` to see the options and `--version` to see the version.
 - [x] `print` and expression statements
 - [x] Variables, assignment and block scopes
 - [x] Control flow
-- [ ] Functions
+- [x] Functions
 - [ ] Classes
 
 Beyond the book's Lox, Venus has `break`, the comma operator, the `?:` ternary and unary `+`. It also reports a missing
@@ -121,13 +121,14 @@ funDecl     → "fun" function ;
 function    → IDENTIFIER "(" parameters? ")" block ;
 parameters  → IDENTIFIER ( "," IDENTIFIER )* ;
 varDecl     → "var" IDENTIFIER ( "=" expression )? ";" ;
-statement   → forStmt | ifStmt | printStmt | whileStmt | breakStmt | block | exprStmt ;
+statement   → forStmt | ifStmt | printStmt | returnStmt | whileStmt | breakStmt | block | exprStmt ;
 forStmt     → "for" "(" ( varDecl | exprStmt | ";" ) expression? ";" expression? ")" statement ;
 ifStmt      → "if" "(" expression ")" statement ( "else" statement )? ;
 whileStmt   → "while" "(" expression ")" statement ;
 breakStmt   → "break" ";" ;
 block       → "{" declaration* "}" ;
 printStmt   → "print" expression ";" ;
+returnStmt  → "return" expression? ";" ;
 exprStmt    → expression ";" ;
 expression  → comma ;
 comma       → assignment ( "," assignment )* ;

@@ -1,0 +1,2 @@
+fun f() { fun g() {} return 1; }
+return 2;

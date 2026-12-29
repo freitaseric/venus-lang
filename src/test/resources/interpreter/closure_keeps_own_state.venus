@@ -1,0 +1,13 @@
+fun counter() {
+  var i = 0;
+  fun next() {
+    i = i + 1;
+    return i;
+  }
+  return next;
+}
+var a = counter();
+var b = counter();
+a();
+print a();
+print b();

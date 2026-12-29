@@ -180,19 +180,27 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     }
 
     @Override
+    public Void visitReturnStmt(Stmt.Return stmt) {
+        Object value = null;
+        if (stmt.value != null) value = evaluate(stmt.value);
+
+        throw new Return(value);
+    }
+
+    @Override
     public Void visitWhileStmt(Stmt.While stmt) {
         try {
             while (isTruthy(evaluate(stmt.condition))) {
                 execute(stmt.body);
             }
-        } catch (BreakException _) {
+        } catch (Break _) {
         }
         return null;
     }
 
     @Override
     public Void visitBreakStmt(Stmt.Break stmt) {
-        throw new BreakException();
+        throw new Break();
     }
 
     @Override
@@ -209,7 +217,7 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
 
     @Override
     public Void visitFunctionStmt(Stmt.Function stmt) {
-        VenusFunction function = new VenusFunction(stmt);
+        VenusFunction function = new VenusFunction(stmt, environment);
         environment.define(stmt.name.lexeme(), function);
         return null;
     }
@@ -282,9 +290,5 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
         }
 
         return object.toString();
-    }
-
-    private static class BreakException extends RuntimeException {
-
     }
 }

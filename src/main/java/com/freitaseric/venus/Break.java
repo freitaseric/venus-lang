@@ -1,0 +1,7 @@
+package com.freitaseric.venus;
+
+public class Break extends RuntimeException {
+    Break() {
+        super(null, null, false, false);
+    }
+}

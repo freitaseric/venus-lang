@@ -1,0 +1,5 @@
+fun f() {
+  return;
+  print "unreachable";
+}
+print f();
