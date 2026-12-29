@@ -19,6 +19,7 @@ Venus is my study project for _Crafting Interpreters_. I implement the language;
   is what the language should do, not whatever it does now. Run them with `./gradlew test`.
 - **Write documentation**, keeping the status and grammar in `README.md` in line with the code.
 - **Commit** when I ask, with messages in the style of `git log`.
-- **Other support work** that does not implement the language, such as CI, the build and releases.
+- **Publish a release** when I ask, following [RELEASE.md](RELEASE.md).
+- **Other support work** that does not implement the language, such as CI and the build.
 
 If you are not sure which side a task is on, ask me first.

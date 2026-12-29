@@ -165,8 +165,7 @@ The AST classes in `Expr.java` and `Stmt.java` are generated. To change them, ed
 python3 tools/generate_ast.py
 ```
 
-To publish a release, set the version in `build.gradle.kts`, commit, and push a tag such as `v0.2.0`. GitHub Actions
-builds an executable for each platform and attaches them to the release.
+To publish a release, follow [RELEASE.md](RELEASE.md).
 
 ## License
 
