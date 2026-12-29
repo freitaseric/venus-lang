@@ -143,15 +143,41 @@ class Parser {
         return expr;
     }
 
-    // conditional → equality ( "?" expression ":" conditional )? ;
+    // conditional → or ( "?" expression ":" conditional )? ;
     private Expr conditional() {
-        Expr expr = equality();
+        Expr expr = or();
 
         if (match(QUESTION)) {
             Expr thenBranch = expression();
             consume(COLON, "Expect ':' after then branch of conditional expression.");
             Expr elseBranch = conditional();
             expr = new Expr.Ternary(expr, thenBranch, elseBranch);
+        }
+
+        return expr;
+    }
+
+    // or → and ( "or" and )* ;
+    private Expr or() {
+        Expr expr = and();
+
+        while (match(OR)) {
+            Token operator = previous();
+            Expr right = and();
+            expr = new Expr.Logical(expr, operator, right);
+        }
+
+        return expr;
+    }
+
+    // and → equality ( "and" equality )* ;
+    private Expr and() {
+        Expr expr = equality();
+
+        while (match(AND)) {
+            Token operator = previous();
+            Expr right = equality();
+            expr = new Expr.Logical(expr, operator, right);
         }
 
         return expr;
