@@ -1,0 +1,7 @@
+fun add(a) {
+  return fun (b) { return a + b; };
+}
+var addOne = add(1);
+var addTen = add(10);
+print addOne(2);
+print addTen(2);

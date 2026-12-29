@@ -21,12 +21,7 @@ public class AstPrinter implements Expr.Visitor<String>, Stmt.Visitor<String> {
 
     @Override
     public String visitFunctionStmt(Stmt.Function stmt) {
-        String params = String.join(" ", stmt.params.stream().map(Token::lexeme).toList());
-        StringBuilder sb = new StringBuilder("(fun " + stmt.name.lexeme() + " (" + params + ")");
-        for (Stmt statement : stmt.body) {
-            sb.append(" ").append(print(statement));
-        }
-        return sb.append(")").toString();
+        return function("fun " + stmt.name.lexeme(), stmt.lambda);
     }
 
     @Override
@@ -114,8 +109,22 @@ public class AstPrinter implements Expr.Visitor<String>, Stmt.Visitor<String> {
     }
 
     @Override
+    public String visitLambdaExpr(Expr.Lambda expr) {
+        return function("fun", expr);
+    }
+
+    @Override
     public String visitAssignExpr(Expr.Assign expr) {
         return parenthesize("= " + expr.name.lexeme(), expr.value);
+    }
+
+    private String function(String head, Expr.Lambda lambda) {
+        String params = String.join(" ", lambda.params.stream().map(Token::lexeme).toList());
+        StringBuilder sb = new StringBuilder("(" + head + " (" + params + ")");
+        for (Stmt statement : lambda.body) {
+            sb.append(" ").append(print(statement));
+        }
+        return sb.append(")").toString();
     }
 
     private String parenthesize(String name, Expr... exprs) {

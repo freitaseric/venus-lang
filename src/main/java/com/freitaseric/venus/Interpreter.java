@@ -163,6 +163,11 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     }
 
     @Override
+    public Object visitLambdaExpr(Expr.Lambda expr) {
+        return new VenusFunction(expr, environment);
+    }
+
+    @Override
     public Void visitIfStmt(Stmt.If stmt) {
         if (isTruthy(evaluate(stmt.condition))) {
             execute(stmt.thenBranch);
@@ -217,7 +222,7 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
 
     @Override
     public Void visitFunctionStmt(Stmt.Function stmt) {
-        VenusFunction function = new VenusFunction(stmt, environment);
+        VenusFunction function = new VenusFunction(stmt.name, stmt.lambda, environment);
         environment.define(stmt.name.lexeme(), function);
         return null;
     }

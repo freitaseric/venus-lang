@@ -1,0 +1,2 @@
+fun apply(f, x) { return f(x); }
+print apply(fun (n) { return n * 2; }, 21);

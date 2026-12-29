@@ -3,10 +3,18 @@ package com.freitaseric.venus;
 import java.util.List;
 
 class VenusFunction implements VenusCallable {
-    private final Stmt.Function declaration;
+    private final Token name;
+    private final Expr.Lambda declaration;
     private final Environment closure;
 
-    VenusFunction(Stmt.Function declaration, Environment closure) {
+    VenusFunction(Token name, Expr.Lambda declaration, Environment closure) {
+        this.name = name;
+        this.closure = closure;
+        this.declaration = declaration;
+    }
+
+    VenusFunction(Expr.Lambda declaration, Environment closure) {
+        this.name = null;
         this.closure = closure;
         this.declaration = declaration;
     }
@@ -33,6 +41,7 @@ class VenusFunction implements VenusCallable {
 
     @Override
     public String toString() {
-        return "<fn " + declaration.name.lexeme() + "/" + arity() + ">";
+        if (name != null) return "<fn " + name.lexeme() + "/" + arity() + ">";
+        return "<fn/" + arity() + ">";
     }
 }

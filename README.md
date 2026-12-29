@@ -107,8 +107,8 @@ Use `--help` to see the options and `--version` to see the version.
 - [x] Functions
 - [ ] Classes
 
-Beyond the book's Lox, Venus has `break`, the comma operator, the `?:` ternary and unary `+`. It also reports a missing
-left-hand operand, as in `* 2`.
+Beyond the book's Lox, Venus has `break`, the comma operator, the `?:` ternary, unary `+` and anonymous functions, as in
+`fun (a) { return a; }`. It also reports a missing left-hand operand, as in `* 2`.
 
 ## Grammar
 
@@ -118,7 +118,8 @@ Expressions go from lowest to highest precedence:
 program     → declaration* EOF ;
 declaration → funDecl | varDecl | statement ;
 funDecl     → "fun" function ;
-function    → IDENTIFIER "(" parameters? ")" block ;
+function    → IDENTIFIER lambda ;
+lambda      → "(" parameters? ")" block ;
 parameters  → IDENTIFIER ( "," IDENTIFIER )* ;
 varDecl     → "var" IDENTIFIER ( "=" expression )? ";" ;
 statement   → forStmt | ifStmt | printStmt | returnStmt | whileStmt | breakStmt | block | exprStmt ;
@@ -143,7 +144,7 @@ factor      → unary ( ( "/" | "*" ) unary )* ;
 unary       → ( "!" | "-" | "+" ) unary | call ;
 call        → primary ( "(" arguments? ")" )* ;
 arguments   → assignment ( "," assignment )* ;
-primary     → NUMBER | STRING | IDENTIFIER | "true" | "false" | "nil" | "(" expression ")" ;
+primary     → NUMBER | STRING | IDENTIFIER | "true" | "false" | "nil" | "(" expression ")" | "fun" lambda ;
 ```
 
 ## Development

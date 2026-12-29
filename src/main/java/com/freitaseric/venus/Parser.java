@@ -36,7 +36,10 @@ class Parser {
     // declaration → funDecl | varDecl | statement ;
     private Stmt declaration() {
         try {
-            if (match(FUN)) return function("function");
+            if (check(FUN) && checkNext(IDENTIFIER)) {
+                match(FUN);
+                return function("function");
+            }
             if (match(VAR)) return varDeclaration();
 
             return statement();
@@ -46,12 +49,9 @@ class Parser {
         }
     }
 
-    // funDecl → "fun" function ;
-    // function → IDENTIFIER "(" parameters? ")" block ;
+    // lambda → "(" parameters? ")" block ;
     // parameters → IDENTIFIER ( "," IDENTIFIER )* ;
-    private Stmt.Function function(String kind) {
-        Token name = consume(IDENTIFIER, "Expect " + kind + " name.");
-        consume(LEFT_PAREN, "Expect '(' after " + kind + " name.");
+    private Expr.Lambda lambda(String kind) {
         List<Token> parameters = new ArrayList<>();
         if (!check(RIGHT_PAREN)) {
             do {
@@ -76,7 +76,18 @@ class Parser {
             this.functionDepth--;
             this.loopDepth = previousLoopDepth;
         }
-        return new Stmt.Function(name, parameters, body);
+
+        return new Expr.Lambda(parameters, body);
+    }
+
+    // funDecl → "fun" function ;
+    // function → IDENTIFIER lambda ;
+    private Stmt.Function function(String kind) {
+        Token name = consume(IDENTIFIER, "Expect " + kind + " name.");
+        consume(LEFT_PAREN, "Expect '(' after " + kind + " name.");
+        Expr.Lambda lambda = lambda(kind);
+
+        return new Stmt.Function(name, lambda);
     }
 
     // varDecl → "var" IDENTIFIER ( "=" expression )? ";" ;
@@ -406,8 +417,12 @@ class Parser {
         return new Expr.Call(callee, paren, arguments);
     }
 
-    // primary → NUMBER | STRING | IDENTIFIER | "true" | "false" | "nil" | "(" expression ")" ;
+    // primary → NUMBER | STRING | IDENTIFIER | "true" | "false" | "nil" | "(" expression ")" | "fun" lambda ;
     private Expr primary() {
+        if (match(FUN)) {
+            consume(LEFT_PAREN, "Expect '(' after 'fun'.");
+            return lambda("lambda");
+        }
         if (match(FALSE)) return new Expr.Literal(false);
         if (match(TRUE)) return new Expr.Literal(true);
         if (match(NIL)) return new Expr.Literal(null);
@@ -463,6 +478,11 @@ class Parser {
     private boolean check(TokenType type) {
         if (isAtEnd()) return false;
         return peek().type() == type;
+    }
+
+    private boolean checkNext(TokenType type) {
+        if (isAtEnd()) return false;
+        return tokens.get(current + 1).type() == type;
     }
 
     private Token advance() {
