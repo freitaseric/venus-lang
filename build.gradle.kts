@@ -1,5 +1,5 @@
 plugins {
-    id("java")
+    id("application")
 }
 
 group = "com.freitaseric"
@@ -25,6 +25,22 @@ val generateVersion = tasks.register<Copy>("generateVersion") {
 
 sourceSets.main {
     java.srcDir(generateVersion)
+}
+
+application {
+    mainClass = "com.freitaseric.venus.Venus"
+}
+
+tasks.jar {
+    from("LICENSE") { into("META-INF") }
+    manifest {
+        attributes("Main-Class" to application.mainClass)
+    }
+}
+
+tasks.run.configure {
+    // The REPL reads from the terminal.
+    standardInput = System.`in`
 }
 
 tasks.test {

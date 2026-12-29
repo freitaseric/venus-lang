@@ -148,13 +148,25 @@ primary     → NUMBER | STRING | IDENTIFIER | "true" | "false" | "nil" | "(" ex
 
 ## Development
 
-You need JDK 25 or newer. Clone the repository, build it and start the REPL:
+You need JDK 25 or newer. Clone the repository and start the REPL:
 
 ```bash
 git clone https://github.com/freitaseric/venus-lang.git
 cd venus-lang
-./gradlew classes
-java -cp build/classes/java/main com.freitaseric.venus.Venus
+./gradlew -q --console=plain run
+```
+
+Or run a file:
+
+```bash
+./gradlew -q --console=plain run --args="example.venus"
+```
+
+To run Venus without Gradle, build the jar. It goes to `build/libs`, with the version in its name:
+
+```bash
+./gradlew jar
+java -jar build/libs/Venus-*.jar example.venus
 ```
 
 Run the tests:
