@@ -10,7 +10,7 @@ EXPR = {"Assign": "Token name, Expr value", "Binary": "Expr left, Token operator
         "Variable": "Token name"}
 STMT = {"Block": "List<Stmt> statements", "Expression": "Expr expression",
         "If": "Expr condition, Stmt thenBranch, Stmt elseBranch", "Print": "Expr expression",
-        "Var": "Token name, Expr initializer"}
+        "Var": "Token name, Expr initializer", "While": "Expr condition, Stmt body"}
 
 
 def define_type(base, name, field_list):

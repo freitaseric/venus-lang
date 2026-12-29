@@ -23,7 +23,7 @@ yes
 ```
 
 > [!NOTE]
-> Venus has no loops or functions yet.
+> Venus has no functions or classes yet.
 
 ## Installation
 
@@ -103,7 +103,7 @@ Use `--help` to see the options and `--version` to see the version.
 - [x] Expression evaluation, with runtime errors
 - [x] `print` and expression statements
 - [x] Variables, assignment and block scopes
-- [ ] Control flow
+- [x] Control flow
 - [ ] Functions
 - [ ] Classes
 
@@ -118,8 +118,10 @@ Expressions go from lowest to highest precedence:
 program     → declaration* EOF ;
 declaration → varDecl | statement ;
 varDecl     → "var" IDENTIFIER ( "=" expression )? ";" ;
-statement   → ifStmt | printStmt | block | exprStmt ;
+statement   → forStmt | ifStmt | printStmt | whileStmt | block | exprStmt ;
+forStmt     → "for" "(" ( varDecl | exprStmt | ";" ) expression? ";" expression? ")" statement ;
 ifStmt      → "if" "(" expression ")" statement ( "else" statement )? ;
+whileStmt   → "while" "(" expression ")" statement ;
 block       → "{" declaration* "}" ;
 printStmt   → "print" expression ";" ;
 exprStmt    → expression ";" ;
