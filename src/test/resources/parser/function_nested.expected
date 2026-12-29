@@ -1,0 +1,1 @@
+(fun outer () (fun inner (a) (print a)) (call inner 1.0))

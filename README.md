@@ -23,7 +23,7 @@ yes
 ```
 
 > [!NOTE]
-> Venus has no functions or classes yet.
+> Functions are in progress: they have no `return` or closures yet. Venus has no classes yet.
 
 ## Installation
 
@@ -116,7 +116,10 @@ Expressions go from lowest to highest precedence:
 
 ```text
 program     → declaration* EOF ;
-declaration → varDecl | statement ;
+declaration → funDecl | varDecl | statement ;
+funDecl     → "fun" function ;
+function    → IDENTIFIER "(" parameters? ")" block ;
+parameters  → IDENTIFIER ( "," IDENTIFIER )* ;
 varDecl     → "var" IDENTIFIER ( "=" expression )? ";" ;
 statement   → forStmt | ifStmt | printStmt | whileStmt | breakStmt | block | exprStmt ;
 forStmt     → "for" "(" ( varDecl | exprStmt | ";" ) expression? ";" expression? ")" statement ;

@@ -1,0 +1,5 @@
+fun greet(greeting, name) {
+  print greeting + ", " + name;
+}
+greet("Hello", "Venus");
+greet("Bye", "Mars");

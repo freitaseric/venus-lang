@@ -1,0 +1,1 @@
+fun outer() { fun inner(a) { print a; } inner(1); }

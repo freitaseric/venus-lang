@@ -20,6 +20,16 @@ public class AstPrinter implements Expr.Visitor<String>, Stmt.Visitor<String> {
     }
 
     @Override
+    public String visitFunctionStmt(Stmt.Function stmt) {
+        String params = String.join(" ", stmt.params.stream().map(Token::lexeme).toList());
+        StringBuilder sb = new StringBuilder("(fun " + stmt.name.lexeme() + " (" + params + ")");
+        for (Stmt statement : stmt.body) {
+            sb.append(" ").append(print(statement));
+        }
+        return sb.append(")").toString();
+    }
+
+    @Override
     public String visitIfStmt(Stmt.If stmt) {
         StringBuilder sb = new StringBuilder("(if ");
         sb.append(stmt.condition.accept(this));
