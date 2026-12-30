@@ -1,0 +1,7 @@
+{
+  var before = 1;
+  var factorial = fun (n) { return n < 2 ? before : n * factorial(n - 1); };
+  var after = 2;
+  print factorial(5);
+  print after;
+}

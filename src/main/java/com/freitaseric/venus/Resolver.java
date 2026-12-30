@@ -7,15 +7,13 @@ import java.util.Stack;
 
 class Resolver implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     private final Interpreter interpreter;
-    private final Stack<Map<String, Boolean>> scopes = new Stack<>();
+    private final Stack<Map<String, Local>> scopes = new Stack<>();
     private FunctionType currentFunction = FunctionType.NONE;
     private int loopDepth = 0;
 
     Resolver(Interpreter interpreter) {
         this.interpreter = interpreter;
     }
-
-    private enum FunctionType {NONE, FUNCTION}
 
     void resolve(List<Stmt> statements) {
         for (Stmt statement : statements) {
@@ -43,8 +41,11 @@ class Resolver implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
 
     @Override
     public Object visitVariableExpr(Expr.Variable expr) {
-        if (!scopes.isEmpty() && scopes.peek().get(expr.name.lexeme()) == Boolean.FALSE) {
-            Venus.error(expr.name, "Can't read local variable in its own initializer.");
+        if (!scopes.isEmpty()) {
+            Local local = scopes.peek().get(expr.name.lexeme());
+            if (local != null && !local.defined) {
+                Venus.error(expr.name, "Can't read local variable in its own initializer.");
+            }
         }
         resolveLocal(expr, expr.name);
         return null;
@@ -180,8 +181,9 @@ class Resolver implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
 
     private void resolveLocal(Expr expr, Token name) {
         for (int i = scopes.size() - 1; i >= 0; i--) {
-            if (scopes.get(i).containsKey(name.lexeme())) {
-                interpreter.resolve(expr, scopes.size() - 1 - i);
+            Local local = scopes.get(i).get(name.lexeme());
+            if (local != null) {
+                interpreter.resolve(expr, scopes.size() - 1 - i, local.index);
                 return;
             }
         }
@@ -206,7 +208,7 @@ class Resolver implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     }
 
     private void beginScope() {
-        scopes.push(new HashMap<String, Boolean>());
+        scopes.push(new HashMap<>());
     }
 
     private void endScope() {
@@ -216,16 +218,28 @@ class Resolver implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     private void declare(Token name) {
         if (scopes.isEmpty()) return;
 
-        Map<String, Boolean> scope = scopes.peek();
+        Map<String, Local> scope = scopes.peek();
         if (scope.containsKey(name.lexeme())) {
             Venus.error(name, "Already a variable with this name in this scope.");
         }
 
-        scope.put(name.lexeme(), false);
+        // The interpreter defines the variables of a scope in this same order.
+        scope.put(name.lexeme(), new Local(scope.size()));
     }
 
     private void define(Token name) {
         if (scopes.isEmpty()) return;
-        scopes.peek().put(name.lexeme(), true);
+        scopes.peek().get(name.lexeme()).defined = true;
+    }
+
+    private enum FunctionType {NONE, FUNCTION}
+
+    private static class Local {
+        final int index;
+        boolean defined = false;
+
+        Local(int index) {
+            this.index = index;
+        }
     }
 }

@@ -7,8 +7,11 @@ import java.util.Map;
 
 public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     final Environment globals = new Environment();
-    private final Map<Expr, Integer> locals = new HashMap<>();
+    private final Map<Expr, Slot> locals = new HashMap<>();
     private Environment environment = globals;
+
+    private record Slot(int distance, int index) {
+    }
 
     Interpreter() {
         globals.define("clock", new VenusCallable() {
@@ -39,8 +42,8 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
         }
     }
 
-    void resolve(Expr expr, int depth) {
-        locals.put(expr, depth);
+    void resolve(Expr expr, int distance, int index) {
+        locals.put(expr, new Slot(distance, index));
     }
 
     @Override
@@ -166,9 +169,9 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     public Object visitAssignExpr(Expr.Assign expr) {
         Object value = evaluate(expr.value);
 
-        Integer distance = locals.get(expr);
-        if (distance != null) {
-            environment.assignAt(distance, expr.name, value);
+        Slot slot = locals.get(expr);
+        if (slot != null) {
+            environment.assignAt(slot.distance(), slot.index(), value);
         } else {
             globals.assign(expr.name, value);
         }
@@ -243,12 +246,19 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
 
     @Override
     public Void visitVarStmt(Stmt.Var stmt) {
+        // A function in the initializer can already use a local variable, so its slot has to exist before.
+        if (!environment.isGlobal()) environment.define(stmt.name.lexeme(), null);
+
         Object value = null;
         if (stmt.initializer != null) {
             value = evaluate(stmt.initializer);
         }
 
-        environment.define(stmt.name.lexeme(), value);
+        if (environment.isGlobal()) {
+            environment.define(stmt.name.lexeme(), value);
+        } else {
+            environment.setLastLocal(value);
+        }
         return null;
     }
 
@@ -274,9 +284,9 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     }
 
     private Object lookUpVariable(Token name, Expr expr) {
-        Integer distance = locals.get(expr);
-        if (distance != null) {
-            return environment.getAt(distance, name.lexeme());
+        Slot slot = locals.get(expr);
+        if (slot != null) {
+            return environment.getAt(slot.distance(), slot.index());
         } else {
             return globals.get(name);
         }

@@ -1,0 +1,11 @@
+fun f(a, b) {
+  var c = "c";
+  {
+    var d = "d";
+    var e = "e";
+    b = "changed";
+    print a + b + c + d + e;
+  }
+  print a + b + c;
+}
+f("a", "b");
