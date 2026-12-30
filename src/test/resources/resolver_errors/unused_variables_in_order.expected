@@ -1,0 +1,3 @@
+Error at 'd': Local variable is never used.
+Error at 'b': Local variable is never used.
+Error at 'c': Local variable is never used.

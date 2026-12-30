@@ -1,1 +1,1 @@
-while (true) { var f = fun () { break; }; }
+while (true) { var f = fun () { break; }; f(); }

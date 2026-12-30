@@ -1,0 +1,3 @@
+var a = 1;
+fun first(a, b) { return a; }
+print first(1, 2);

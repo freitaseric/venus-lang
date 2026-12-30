@@ -11,7 +11,8 @@ Venus is a work-in-progress programming language written in Java. It is my study
 // example.venus
 var answer = 1 + 2 * 3;
 {
-  var answer = "hidden";
+  var answer = "local";
+  print answer;
 }
 print answer == 7 ? "yes" : "no";
 ```
@@ -19,6 +20,7 @@ print answer == 7 ? "yes" : "no";
 This program prints:
 
 ```text
+local
 yes
 ```
 
@@ -108,7 +110,8 @@ Use `--help` to see the options and `--version` to see the version.
 - [ ] Classes
 
 Beyond the book's Lox, Venus has `break`, the comma operator, the `?:` ternary, unary `+` and anonymous functions, as in
-`fun (a) { return a; }`. It also reports a missing left-hand operand, as in `* 2`.
+`fun (a) { return a; }`. It also reports a missing left-hand operand, as in `* 2`, and local variables that are
+never used.
 
 ## Grammar
 

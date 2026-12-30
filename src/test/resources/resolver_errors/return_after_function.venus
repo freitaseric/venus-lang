@@ -1,2 +1,2 @@
-fun f() { fun g() {} return 1; }
+fun f() { fun g() {} return g; }
 return 2;

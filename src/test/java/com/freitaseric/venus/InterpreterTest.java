@@ -51,7 +51,7 @@ class InterpreterTest {
     @Test
     void leavesTheBlockScopeAfterARuntimeError() {
         Interpreter interpreter = new Interpreter();
-        run(interpreter, "var a = 1; { var a = 2; -nil; }");
+        run(interpreter, "var a = 1; { var a = 2; a; -nil; }");
 
         assertEquals(List.of("1"), run(interpreter, "print a;").out());
     }

@@ -1,6 +1,6 @@
 package com.freitaseric.venus;
 
-import java.util.HashMap;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Stack;
@@ -42,12 +42,13 @@ class Resolver implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     @Override
     public Object visitVariableExpr(Expr.Variable expr) {
         if (!scopes.isEmpty()) {
-            Local local = scopes.peek().get(expr.name.lexeme());
-            if (local != null && !local.defined) {
+            Local current = scopes.peek().get(expr.name.lexeme());
+            if (current != null && !current.defined) {
                 Venus.error(expr.name, "Can't read local variable in its own initializer.");
             }
         }
-        resolveLocal(expr, expr.name);
+        Local local = resolveLocal(expr, expr.name);
+        if (local != null) local.used = true;
         return null;
     }
 
@@ -179,14 +180,15 @@ class Resolver implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
         expr.accept(this);
     }
 
-    private void resolveLocal(Expr expr, Token name) {
+    private Local resolveLocal(Expr expr, Token name) {
         for (int i = scopes.size() - 1; i >= 0; i--) {
             Local local = scopes.get(i).get(name.lexeme());
             if (local != null) {
                 interpreter.resolve(expr, scopes.size() - 1 - i, local.index);
-                return;
+                return local;
             }
         }
+        return null;
     }
 
     private void resolveLambda(Expr.Lambda lambda) {
@@ -199,6 +201,8 @@ class Resolver implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
         for (Token param : lambda.params) {
             declare(param);
             define(param);
+            // The caller decides how many arguments to pass, so a function may not need all of them.
+            scopes.peek().get(param.lexeme()).used = true;
         }
         resolve(lambda.body);
         endScope();
@@ -208,11 +212,13 @@ class Resolver implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     }
 
     private void beginScope() {
-        scopes.push(new HashMap<>());
+        scopes.push(new LinkedHashMap<>());
     }
 
     private void endScope() {
-        scopes.pop();
+        for (Local local : scopes.pop().values()) {
+            if (!local.used) Venus.error(local.name, "Local variable is never used.");
+        }
     }
 
     private void declare(Token name) {
@@ -224,7 +230,7 @@ class Resolver implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
         }
 
         // The interpreter defines the variables of a scope in this same order.
-        scope.put(name.lexeme(), new Local(scope.size()));
+        scope.put(name.lexeme(), new Local(name, scope.size()));
     }
 
     private void define(Token name) {
@@ -235,10 +241,13 @@ class Resolver implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     private enum FunctionType {NONE, FUNCTION}
 
     private static class Local {
+        final Token name;
         final int index;
         boolean defined = false;
+        boolean used = false;
 
-        Local(int index) {
+        Local(Token name, int index) {
+            this.name = name;
             this.index = index;
         }
     }

@@ -1,0 +1,1 @@
+{ var b; var a; var c; { var d; } print a; }

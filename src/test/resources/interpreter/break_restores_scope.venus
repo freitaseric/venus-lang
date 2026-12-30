@@ -1,6 +1,7 @@
 var a = "outer";
 for (var i = 0; i < 3; i = i + 1) {
   var a = "inner";
+  print a;
   break;
 }
 print a;
