@@ -9,8 +9,6 @@ import static com.freitaseric.venus.TokenType.*;
 class Parser {
     private final List<Token> tokens;
     private final boolean repl;
-    private int loopDepth = 0;
-    private int functionDepth = 0;
     private int current = 0;
 
     Parser(List<Token> tokens) {
@@ -66,17 +64,7 @@ class Parser {
 
         consume(LEFT_BRACE, "Expect '{' before " + kind + " body.");
 
-        int previousLoopDepth = this.loopDepth;
-        List<Stmt> body;
-        try {
-            this.functionDepth++;
-            this.loopDepth = 0;
-            body = block();
-        } finally {
-            this.functionDepth--;
-            this.loopDepth = previousLoopDepth;
-        }
-
+        List<Stmt> body = block();
         return new Expr.Lambda(parameters, body);
     }
 
@@ -141,13 +129,7 @@ class Parser {
         }
         consume(RIGHT_PAREN, "Expect ')' after for clauses.");
 
-        Stmt body;
-        try {
-            this.loopDepth++;
-            body = statement();
-        } finally {
-            this.loopDepth--;
-        }
+        Stmt body = statement();
 
         if (increment != null) {
             body = new Stmt.Block(Arrays.asList(body, new Stmt.Expression(increment)));
@@ -189,8 +171,6 @@ class Parser {
     private Stmt returnStatement() {
         Token keyword = previous();
 
-        if (functionDepth < 1) Venus.error(keyword, "Can't use 'return' outside of a function.");
-
         Expr value = null;
         if (!check(SEMICOLON)) {
             value = expression();
@@ -205,13 +185,7 @@ class Parser {
         consume(LEFT_PAREN, "Expect '(' after while.");
         Expr condition = expression();
         consume(RIGHT_PAREN, "Expect ')' after while condition.");
-        Stmt body;
-        try {
-            this.loopDepth++;
-            body = statement();
-        } finally {
-            this.loopDepth--;
-        }
+        Stmt body = statement();
 
 
         return new Stmt.While(condition, body);
@@ -220,7 +194,6 @@ class Parser {
     // breakStmt → "break" ";" ;
     private Stmt breakStatement() {
         Token keyword = previous();
-        if (loopDepth < 1) Venus.error(keyword, "Can't use 'break' outside of a loop.");
         consume(SEMICOLON, "Expect ';' after break.");
         return new Stmt.Break(keyword);
     }

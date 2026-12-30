@@ -1,0 +1,8 @@
+var a = "global";
+{
+  fun change() { a = "changed"; }
+  var a = "block";
+  change();
+  print a;
+}
+print a;

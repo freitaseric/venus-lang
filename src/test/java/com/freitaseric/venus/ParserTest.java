@@ -56,17 +56,20 @@ class ParserTest {
         String source = Files.readString(ERROR_CASES.resolve(name + ".venus"));
         String expected = Files.readString(ERROR_CASES.resolve(name + ".expected")).strip();
 
+        assertEquals(expected, errorsFrom(() -> new Parser(new Scanner(source).scanTokens()).parse()));
+    }
+
+    static String errorsFrom(Runnable code) {
         PrintStream originalErr = System.err;
         ByteArrayOutputStream captured = new ByteArrayOutputStream();
         System.setErr(new PrintStream(captured, true));
         try {
-            new Parser(new Scanner(source).scanTokens()).parse();
+            code.run();
         } finally {
             System.setErr(originalErr);
         }
 
         // Only the messages matter here, not the line numbers.
-        String actual = captured.toString().replaceAll("(?m)^\\[line \\d+] ", "").strip();
-        assertEquals(expected, actual);
+        return captured.toString().replaceAll("(?m)^\\[line \\d+] ", "").strip();
     }
 }

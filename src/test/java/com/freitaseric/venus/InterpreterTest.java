@@ -74,6 +74,7 @@ class InterpreterTest {
         Venus.hadRuntimeError = false;
 
         List<Stmt> statements = new Parser(new Scanner(source).scanTokens()).parse();
+        new Resolver(interpreter).resolve(statements);
         assertFalse(Venus.hadError);
 
         PrintStream originalOut = System.out;
