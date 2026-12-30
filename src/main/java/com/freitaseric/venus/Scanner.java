@@ -133,7 +133,9 @@ public class Scanner {
                 } else if (isAlpha(c)) {
                     identifier();
                 } else {
-                    Venus.error(line, "Unexpected character.");
+                    int codePoint = source.codePointAt(start);
+                    current = start + Character.charCount(codePoint);
+                    Venus.error(line, "Unexpected character '" + Character.toString(codePoint) + "'.");
                 }
                 break;
         }

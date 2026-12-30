@@ -5,6 +5,10 @@ All notable changes to Venus are listed here. The format is based on
 
 ## [Unreleased]
 
+### Fixed
+
+- The error for an unexpected character says which character it is, and an emoji is reported only once.
+
 ## [0.4.1] - 2026-12-29
 
 Venus now has functions. This release includes everything from 0.4.0, which was tagged but never published.
