@@ -2,7 +2,7 @@ name: Release
 
 on:
   push:
-    tags: ["v*"]
+    tags: [ "v*" ]
   # Manual run: builds and tests the executables without publishing a release.
   workflow_dispatch:
 
@@ -17,10 +17,10 @@ jobs:
       matrix:
         include:
           - target: macos-arm64
-            os: macos-15
+            os: macos-26
           # 25.0.1 is the last GraalVM Community release for Intel Macs.
           - target: macos-x64
-            os: macos-15-intel
+            os: macos-26-intel
             java: "25.0.1"
           - target: windows-x64
             os: windows-latest
@@ -42,9 +42,15 @@ jobs:
         run: ./gradlew test
 
       # Default shell on purpose: Git Bash does not find native-image.cmd on Windows.
-      # By default, x64 executables only start on CPUs with AVX2 (about 2013 or newer).
+      # By default, x64 executables only start on CPUs with AVX2 (about 2013 or newer),
+      # and macOS executables only start on the version that built them or newer.
+      # The quotes keep PowerShell from splitting the argument at the dot.
       - name: Build the executable
-        run: native-image ${{ endsWith(matrix.target, 'x64') && '-march=compatibility' || '' }} -cp build/classes/java/main -o venus com.freitaseric.venus.Venus
+        run: native-image '-EMACOSX_DEPLOYMENT_TARGET=15.0' ${{ endsWith(matrix.target, 'x64') && '-march=compatibility' || '' }} -cp build/classes/java/main -o venus com.freitaseric.venus.Venus
+
+      - name: Check the oldest macOS that can run it
+        if: runner.os == 'macOS'
+        run: otool -l venus | grep 'minos 15.0'
 
       - name: Run an example
         shell: bash
@@ -87,8 +93,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    steps:
-      # The release notes need the commits since the previous tag.
+    steps: # The release notes need the commits since the previous tag.
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
