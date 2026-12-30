@@ -5,6 +5,10 @@ All notable changes to Venus are listed here. The format is based on
 
 ## [Unreleased]
 
+### Added
+
+- A `#!` first line is ignored, so a `.venus` file can be run as a script.
+
 ### Fixed
 
 - The error for an unexpected character says which character it is, and an emoji is reported only once.

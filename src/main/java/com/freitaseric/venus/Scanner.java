@@ -47,6 +47,10 @@ public class Scanner {
     }
 
     List<Token> scanTokens() {
+        if (source.startsWith("#!")) {
+            while (peek() != '\n' && !isAtEnd()) advance();
+        }
+
         while (!isAtEnd()) {
             start = current;
             scanToken();

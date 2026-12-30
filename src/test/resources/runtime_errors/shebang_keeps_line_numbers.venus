@@ -1,0 +1,2 @@
+#!/usr/bin/env venus
+print -nil;
