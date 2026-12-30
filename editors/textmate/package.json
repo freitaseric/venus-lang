@@ -1,0 +1,24 @@
+{
+  "name": "venus",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "venus",
+        "extensions": [
+          ".venus"
+        ]
+      }
+    ],
+    "grammars": [
+      {
+        "language": "venus",
+        "scopeName": "source.venus",
+        "path": "./syntaxes/venus.tmLanguage.json"
+      }
+    ]
+  }
+}

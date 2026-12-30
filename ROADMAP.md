@@ -6,9 +6,8 @@ What comes next for Venus: native functions and a better developer experience in
 
 - [x] Say which character is unexpected: include it in the message of the `default` case in `Scanner`.
 - [x] Shebang: in `Scanner`, skip the first line if the source starts with `#!`.
-- [ ] Endless recursion: count the depth in `visitCallExpr` and throw a `RuntimeError` past a limit, instead of a Java
-  `StackOverflowError`.
-- [ ] TextMate grammar, for highlighting in IntelliJ without a plugin (needs no release).
+- [x] Endless recursion: catch the `StackOverflowError` in `visitCallExpr` and throw a `RuntimeError`.
+- [x] TextMate grammar, for highlighting in IntelliJ without a plugin (needs no release).
 
 ## 0.4.3: a base for native functions
 

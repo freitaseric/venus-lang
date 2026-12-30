@@ -1,0 +1,107 @@
+{
+  "scopeName": "source.venus",
+  "patterns": [
+    {
+      "include": "#shebang"
+    },
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#strings"
+    },
+    {
+      "include": "#functions"
+    },
+    {
+      "include": "#keywords"
+    },
+    {
+      "include": "#calls"
+    },
+    {
+      "include": "#numbers"
+    },
+    {
+      "include": "#identifiers"
+    },
+    {
+      "include": "#operators"
+    }
+  ],
+  "repository": {
+    "shebang": {
+      "name": "comment.line.shebang.venus",
+      "match": "\\A#!.*$"
+    },
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.double-slash.venus",
+          "match": "//.*$"
+        },
+        {
+          "name": "comment.block.venus",
+          "begin": "/\\*",
+          "end": "\\*/"
+        }
+      ]
+    },
+    "strings": {
+      "name": "string.quoted.double.venus",
+      "begin": "\"",
+      "end": "\""
+    },
+    "functions": {
+      "match": "\\b(fun)\\s+([A-Za-z_][A-Za-z0-9_]*)",
+      "captures": {
+        "1": {
+          "name": "storage.type.function.venus"
+        },
+        "2": {
+          "name": "entity.name.function.venus"
+        }
+      }
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.venus",
+          "match": "\\b(if|else|for|while|break|return|print)\\b"
+        },
+        {
+          "name": "storage.type.venus",
+          "match": "\\b(var|fun|class)\\b"
+        },
+        {
+          "name": "keyword.control.logical.venus",
+          "match": "\\b(and|or)\\b"
+        },
+        {
+          "name": "constant.language.venus",
+          "match": "\\b(true|false|nil)\\b"
+        },
+        {
+          "name": "variable.language.venus",
+          "match": "\\b(this|super)\\b"
+        }
+      ]
+    },
+    "calls": {
+      "name": "entity.name.function.venus",
+      "match": "\\b[A-Za-z_][A-Za-z0-9_]*(?=\\s*\\()"
+    },
+    "numbers": {
+      "name": "constant.numeric.venus",
+      "match": "\\b[0-9]+(\\.[0-9]+)?"
+    },
+    "identifiers": {
+      "name": "variable.other.venus",
+      "match": "\\b[A-Za-z_][A-Za-z0-9_]*\\b"
+    },
+    "operators": {
+      "name": "keyword.operator.venus",
+      "match": "==|!=|<=|>=|[=<>!+\\-*/?:]"
+    }
+  }
+}

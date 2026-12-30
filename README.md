@@ -95,7 +95,14 @@ Or run a file:
 venus example.venus
 ```
 
+A file whose first line starts with `#!` can run as a script. On macOS and Linux, start it with
+`#!/usr/bin/env venus` and make it executable with `chmod +x example.venus`.
+
 Use `--help` to see the options and `--version` to see the version.
+
+## Syntax highlighting
+
+There is a TextMate grammar in `editors/textmate`. See [how to install it in your editor](editors/README.md).
 
 ## Status
 

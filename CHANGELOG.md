@@ -8,10 +8,12 @@ All notable changes to Venus are listed here. The format is based on
 ### Added
 
 - A `#!` first line is ignored, so a `.venus` file can be run as a script.
+- A TextMate grammar in `editors/textmate`, for syntax highlighting, with a [guide](https://github.com/freitaseric/venus-lang/blob/main/editors/README.md) to install it.
 
 ### Fixed
 
 - The error for an unexpected character says which character it is, and an emoji is reported only once.
+- Endless recursion is reported as `Stack overflow.`, with its line, instead of crashing with a Java error.
 
 ## [0.4.1] - 2026-12-29
 
