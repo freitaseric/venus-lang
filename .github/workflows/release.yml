@@ -93,10 +93,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    steps: # The release notes need the commits since the previous tag.
+    steps:
       - uses: actions/checkout@v7
-        with:
-          fetch-depth: 0
 
       - uses: actions/download-artifact@v8
         with:
@@ -106,10 +104,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          previous=$(git describe --tags --abbrev=0 --match 'v*' HEAD^)
-          {
-            git log --reverse --format='- %s' --invert-grep --grep='^chore: release' "$previous..HEAD"
-            echo
-            echo "**Full Changelog**: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/$previous...$GITHUB_REF_NAME"
-          } > "$RUNNER_TEMP/notes.md"
+          tools/release_notes.sh "${GITHUB_REF_NAME#v}" > "$RUNNER_TEMP/notes.md"
           gh release create "$GITHUB_REF_NAME" venus-*.tar.gz venus.jar --verify-tag --notes-file "$RUNNER_TEMP/notes.md"

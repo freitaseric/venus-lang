@@ -1,0 +1,88 @@
+# Changelog
+
+All notable changes to Venus are listed here. The format is based on
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [Unreleased]
+
+## [0.4.1] - 2026-12-29
+
+Venus now has functions. This release includes everything from 0.4.0, which was tagged but never published.
+
+### Added
+
+- Functions with `fun`, `return` and closures.
+- Anonymous functions, as in `fun (a) { return a; }`.
+- Function calls and the first native function, `clock`.
+- `venus.jar`, which runs on any system with Java 25 or newer.
+
+### Changed
+
+- **Breaking:** in a block or function, it is an error to declare a variable twice or to read it in its own initializer.
+- **Breaking:** it is an error to declare a local variable or function that is never used.
+- Local variables are faster: they are looked up by position instead of by name.
+
+## [0.3.0] - 2026-12-28
+
+Venus now has control flow.
+
+### Added
+
+- `if` and `else`.
+- `while` and `for` loops, with `break`.
+- The logical operators `and` and `or`.
+
+### Fixed
+
+- Strings keep line breaks and backslashes as written.
+- The x64 executables also run on older CPUs, without AVX2.
+
+## [0.2.0] - 2026-12-27
+
+Venus now runs real programs, with statements, variables and scopes.
+
+### Added
+
+- `print`, `var`, assignment and `{ }` blocks.
+- The REPL shows the value of an expression typed without `;`.
+- An executable for Intel Macs.
+
+### Changed
+
+- **Breaking:** in files, statements need a `;`, and only `print` shows a value.
+- All syntax errors in a file are reported at once.
+
+### Fixed
+
+- The executable for Apple silicon also runs on macOS 15. The one in 0.1.1 needs macOS 26.
+
+## [0.1.1] - 2026-12-27
+
+Venus now ships as a native executable, with no Java required.
+
+### Added
+
+- Executables for macOS (arm64), Linux (x64 and arm64) and Windows (x64).
+- The `--version` and `--help` options.
+
+### Fixed
+
+- Unknown options and unreadable files show a clear error.
+
+## [0.1.0] - 2026-12-27
+
+First release of Venus. It evaluates a single expression, from a file or in the REPL.
+
+### Added
+
+- Numbers, strings, booleans and `nil`, with arithmetic and comparisons.
+- The `?:` ternary, the comma operator and unary `+`.
+- `//` and `/* */` comments.
+- Syntax and runtime errors with the line number.
+
+[Unreleased]: https://github.com/freitaseric/venus-lang/compare/v0.4.1...HEAD
+[0.4.1]: https://github.com/freitaseric/venus-lang/compare/v0.3.0...v0.4.1
+[0.3.0]: https://github.com/freitaseric/venus-lang/compare/v0.2.0...v0.3.0
+[0.2.0]: https://github.com/freitaseric/venus-lang/compare/v0.1.1...v0.2.0
+[0.1.1]: https://github.com/freitaseric/venus-lang/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/freitaseric/venus-lang/commits/v0.1.0

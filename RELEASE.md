@@ -10,8 +10,8 @@ The examples use `0.3.0`. Replace it with your version.
 - The version lives only in `build.gradle.kts`. During development it ends in `-SNAPSHOT`.
 - Pushing a `v*` tag starts `.github/workflows/release.yml`. It tests and builds an executable for each platform and
   one jar for all of them, checks that `venus --version` matches the tag, and publishes the release on GitHub.
-- The release notes are the commit titles since the previous tag, except `chore: release ...`. Check the titles before
-  you push: they become public as written.
+- The release notes are the section of the version in [CHANGELOG.md](CHANGELOG.md), which follows
+  [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The install commands in `README.md` always download the latest release.
 
 ## Before you start
@@ -19,49 +19,58 @@ The examples use `0.3.0`. Replace it with your version.
 - You are on `main`, up to date with `origin/main`, with no uncommitted changes.
 - The status and grammar in `README.md` match the code.
 - If you changed the build or the workflow, run it without publishing: `gh workflow run release.yml --ref main`.
+- `Unreleased` in `CHANGELOG.md` has every change that matters to users, and only those. Compare it with the commits:
 
-See what goes into the release:
+  ```bash
+  git log --reverse --format='- %s' "$(git describe --tags --abbrev=0 --match 'v*')..HEAD"
+  ```
 
-```bash
-git log --reverse --format='- %s' "$(git describe --tags --abbrev=0 --match 'v*')..HEAD"
-```
+Group the changes under `Added`, `Changed`, `Deprecated`, `Removed`, `Fixed` or `Security`, and start the ones that break
+existing programs with `**Breaking:**`. Keep each item on one line, because GitHub shows every line break in the notes.
 
 ## Publish
 
 1. In `build.gradle.kts`, remove `-SNAPSHOT` from the version: `version = "0.3.0"`.
 
-2. Run the tests:
+2. In `CHANGELOG.md`, rename `Unreleased` to `[0.3.0] - YYYY-MM-DD` and add an empty `Unreleased` above it. At the end of
+   the file, add the link of the version and update the one of `Unreleased`. Then read the notes as they will be published:
+
+   ```bash
+   tools/release_notes.sh 0.3.0
+   ```
+
+3. Run the tests:
 
    ```bash
    ./gradlew test
    ```
 
-3. Commit only that change:
+4. Commit only those changes:
 
    ```bash
-   git commit -m "chore: release v0.3.0" build.gradle.kts
+   git commit -m "chore: release v0.3.0" build.gradle.kts CHANGELOG.md
    ```
 
-4. Create an annotated tag. The message is the version and its theme:
+5. Create an annotated tag. The message is the version and its theme:
 
    ```bash
    git tag -a v0.3.0 -m "Venus v0.3.0: control flow"
    ```
 
-5. Push the branch and the tag together:
+6. Push the branch and the tag together:
 
    ```bash
    git push --atomic origin main v0.3.0
    ```
 
-6. Follow the workflow until it ends:
+7. Follow the workflow until it ends:
 
    ```bash
    gh run list --workflow release.yml --limit 1
    gh run watch <run-id> --exit-status
    ```
 
-7. Check that the release has the notes, `venus.jar` and five `.tar.gz` files (macOS and Linux for arm64 and x64, and
+8. Check that the release has the notes, `venus.jar` and five `.tar.gz` files (macOS and Linux for arm64 and x64, and
    Windows x64):
 
    ```bash

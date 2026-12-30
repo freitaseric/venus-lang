@@ -187,7 +187,7 @@ The AST classes in `Expr.java` and `Stmt.java` are generated. To change them, ed
 python3 tools/generate_ast.py
 ```
 
-To publish a release, follow [RELEASE.md](RELEASE.md).
+The changes of each version are in [CHANGELOG.md](CHANGELOG.md). To publish a release, follow [RELEASE.md](RELEASE.md).
 
 ## License
 
