@@ -5,6 +5,10 @@ All notable changes to Venus are listed here. The format is based on
 
 ## [Unreleased]
 
+## [0.4.3] - 2026-12-30
+
+Native functions to read input and convert values.
+
 ### Added
 
 - `type(x)` returns the type of a value: `number`, `string`, `boolean`, `nil` or `function`.
@@ -105,7 +109,8 @@ First release of Venus. It evaluates a single expression, from a file or in the 
 - `//` and `/* */` comments.
 - Syntax and runtime errors with the line number.
 
-[Unreleased]: https://github.com/freitaseric/venus-lang/compare/v0.4.2...HEAD
+[Unreleased]: https://github.com/freitaseric/venus-lang/compare/v0.4.3...HEAD
+[0.4.3]: https://github.com/freitaseric/venus-lang/compare/v0.4.2...v0.4.3
 [0.4.2]: https://github.com/freitaseric/venus-lang/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/freitaseric/venus-lang/compare/v0.3.0...v0.4.1
 [0.3.0]: https://github.com/freitaseric/venus-lang/compare/v0.2.0...v0.3.0
