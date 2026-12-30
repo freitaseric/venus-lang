@@ -1,0 +1,9 @@
+print num("2.5") + 1;
+print num("-3");
+print num("42") == 42;
+print num("abc");
+print num("");
+print num(" 1");
+print num("1.");
+print num("NaN");
+print num(str(7)) + 1;

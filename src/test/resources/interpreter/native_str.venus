@@ -1,0 +1,6 @@
+print str(1) + "!";
+print str(2.5);
+print str(nil) + str(true);
+print type(str(1));
+print str("a");
+print str(clock);

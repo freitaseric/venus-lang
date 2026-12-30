@@ -11,11 +11,11 @@ What comes next for Venus: native functions and a better developer experience in
 
 ## 0.4.3: a base for native functions
 
-- [ ] Move `clock` to its own class, which defines all native functions.
-- [ ] Errors in native functions: they throw an exception with only a message, and `visitCallExpr` turns it into a
+- [x] Move `clock` to its own class, which defines all native functions.
+- [x] Errors in native functions: they throw an exception with only a message, and `visitCallExpr` turns it into a
   `RuntimeError` at `expr.paren`.
-- [ ] Show the name: `<native fn clock>`.
-- [ ] Add `type(x)`, `str(x)`, `num(text)` and `input()`.
+- [x] Show the name: `<native fn clock/0>`.
+- [x] Add `type(x)`, `str(x)`, `num(text)` and `input(prompt)`.
 
 `num` with invalid text and `input` at the end of the input return `nil`, because Venus cannot catch errors yet.
 

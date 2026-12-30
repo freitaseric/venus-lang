@@ -5,6 +5,17 @@ All notable changes to Venus are listed here. The format is based on
 
 ## [Unreleased]
 
+### Added
+
+- `type(x)` returns the type of a value: `number`, `string`, `boolean`, `nil` or `function`.
+- `str(x)` turns a value into the text `print` would show.
+- `num(text)` turns text such as `"-2.5"` into a number, or `nil` when it is not one.
+- `input(prompt)` shows the prompt and reads a line, or returns `nil` at the end of the input.
+
+### Changed
+
+- Printing a native function shows its name and number of parameters, as in `<native fn clock/0>`.
+
 ## [0.4.2] - 2026-12-30
 
 Clearer errors, script files and syntax highlighting.

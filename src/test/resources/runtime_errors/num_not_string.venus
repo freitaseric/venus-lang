@@ -1,0 +1,2 @@
+// a native error reports the line of the call
+num(true);

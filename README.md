@@ -100,6 +100,16 @@ A file whose first line starts with `#!` can run as a script. On macOS and Linux
 
 Use `--help` to see the options and `--version` to see the version.
 
+## Native functions
+
+| Function        | Returns                                                                         |
+|-----------------|---------------------------------------------------------------------------------|
+| `clock()`       | The seconds since 1 January 1970.                                               |
+| `type(x)`       | The type of `x`: `"number"`, `"string"`, `"boolean"`, `"nil"` or `"function"`.  |
+| `str(x)`        | `x` as the text `print` would show.                                             |
+| `num(text)`     | The number in `text`, such as `"-2.5"`, or `nil` when it is not one.            |
+| `input(prompt)` | A line typed after `prompt`, or `nil` at the end of the input.                  |
+
 ## Syntax highlighting
 
 There is a TextMate grammar in `editors/textmate`. See [how to install it in your editor](editors/README.md).

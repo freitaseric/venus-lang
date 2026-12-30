@@ -1,0 +1,8 @@
+print type(1);
+print type("a");
+print type(true);
+print type(nil);
+print type(clock);
+fun f() {}
+print type(f);
+print type(type(1));
