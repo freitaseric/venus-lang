@@ -5,6 +5,10 @@ All notable changes to Venus are listed here. The format is based on
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-12-30
+
+Clearer errors, script files and syntax highlighting.
+
 ### Added
 
 - A `#!` first line is ignored, so a `.venus` file can be run as a script.
@@ -90,7 +94,8 @@ First release of Venus. It evaluates a single expression, from a file or in the 
 - `//` and `/* */` comments.
 - Syntax and runtime errors with the line number.
 
-[Unreleased]: https://github.com/freitaseric/venus-lang/compare/v0.4.1...HEAD
+[Unreleased]: https://github.com/freitaseric/venus-lang/compare/v0.4.2...HEAD
+[0.4.2]: https://github.com/freitaseric/venus-lang/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/freitaseric/venus-lang/compare/v0.3.0...v0.4.1
 [0.3.0]: https://github.com/freitaseric/venus-lang/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/freitaseric/venus-lang/compare/v0.1.1...v0.2.0
