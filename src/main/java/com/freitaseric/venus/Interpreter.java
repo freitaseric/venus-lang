@@ -10,9 +10,6 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     private final Map<Expr, Slot> locals = new HashMap<>();
     private Environment environment = globals;
 
-    private record Slot(int distance, int index) {
-    }
-
     Interpreter() {
         globals.define("clock", new VenusCallable() {
             @Override
@@ -157,7 +154,11 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
             throw new RuntimeError(expr.paren, "Expected " + function.arity() + " arguments but got " + arguments.size() + ".");
         }
 
-        return function.call(this, arguments);
+        try {
+            return function.call(this, arguments);
+        } catch (StackOverflowError e) {
+            throw new RuntimeError(expr.paren, "Stack overflow.");
+        }
     }
 
     @Override
@@ -328,5 +329,8 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
         }
 
         return object.toString();
+    }
+
+    private record Slot(int distance, int index) {
     }
 }
