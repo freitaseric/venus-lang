@@ -57,6 +57,8 @@ jobs:
         run: |
           echo 'print 1 + 2 * 3 == 7 ? "yes" : "no";' > example.venus
           ./venus example.venus | grep yes
+          echo 'fun f() { f(); } f();' > overflow.venus
+          { ./venus overflow.venus 2>&1 || true; } | grep 'Stack overflow.'
 
       # The jar is the same on every platform, so only one of them builds it.
       - name: Build the jar
