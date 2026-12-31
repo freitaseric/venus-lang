@@ -5,6 +5,10 @@ All notable changes to Venus are listed here. The format is based on
 
 ## [Unreleased]
 
+## [0.4.4] - 2026-12-30
+
+Error messages that show where the error happened.
+
 ### Added
 
 - Syntax and runtime errors show the line of code, with a `^` under the place of the error.
@@ -118,7 +122,8 @@ First release of Venus. It evaluates a single expression, from a file or in the 
 - `//` and `/* */` comments.
 - Syntax and runtime errors with the line number.
 
-[Unreleased]: https://github.com/freitaseric/venus-lang/compare/v0.4.3...HEAD
+[Unreleased]: https://github.com/freitaseric/venus-lang/compare/v0.4.4...HEAD
+[0.4.4]: https://github.com/freitaseric/venus-lang/compare/v0.4.3...v0.4.4
 [0.4.3]: https://github.com/freitaseric/venus-lang/compare/v0.4.2...v0.4.3
 [0.4.2]: https://github.com/freitaseric/venus-lang/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/freitaseric/venus-lang/compare/v0.3.0...v0.4.1
