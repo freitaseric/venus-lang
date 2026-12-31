@@ -104,7 +104,8 @@ Use `--help` to see the options and `--version` to see the version.
 
 `venus lsp` starts a language server, which talks over standard input and output. Editors that support the
 [Language Server Protocol](https://microsoft.github.io/language-server-protocol/) can run it to show syntax errors,
-and errors such as an unused local variable, while you type. There is no extension that does this setup for you yet.
+and errors such as an unused local variable, while you type. For IntelliJ IDEA, there is a
+[plugin](editors/README.md#intellij-idea-plugin).
 
 ## Native functions
 

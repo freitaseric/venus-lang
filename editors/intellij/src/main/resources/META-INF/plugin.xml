@@ -1,0 +1,27 @@
+<idea-plugin>
+    <id>com.freitaseric.venus</id>
+    <name>Venus</name>
+    <vendor url="https://github.com/freitaseric/venus-lang">freitaseric</vendor>
+    <description><![CDATA[
+    <p>Support for <a href="https://github.com/freitaseric/venus-lang">Venus</a>, a small scripting language built while
+    studying <i>Crafting Interpreters</i>.</p>
+    <ul>
+        <li>Syntax highlighting for <code>.venus</code> files.</li>
+        <li>Errors while you type: syntax errors, and errors such as an unused local variable, from the Venus language
+        server. Your code is not run.</li>
+    </ul>
+    <p>Errors need <code>venus</code> 0.4.5 or newer in the <code>PATH</code>
+    (<a href="https://github.com/freitaseric/venus-lang#installation">how to install it</a>).</p>
+    <p>Completion and go to definition are not supported yet.</p>
+    ]]></description>
+
+    <depends>com.intellij.modules.lsp</depends>
+    <depends>com.intellij.modules.ultimate</depends>
+    <depends>org.jetbrains.plugins.textmate</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <platform.lsp.integrationProvider implementation="com.freitaseric.venus.intellij.VenusLspProvider"/>
+        <textmate.bundleProvider implementation="com.freitaseric.venus.intellij.VenusTextMateBundle"/>
+        <fileIconProvider implementation="com.freitaseric.venus.intellij.VenusFileIcon"/>
+    </extensions>
+</idea-plugin>
