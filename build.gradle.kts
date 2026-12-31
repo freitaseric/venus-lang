@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "com.freitaseric"
-version = "0.4.5-SNAPSHOT"
+version = "0.4.5"
 
 repositories {
     mavenCentral()

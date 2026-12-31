@@ -5,6 +5,10 @@ All notable changes to Venus are listed here. The format is based on
 
 ## [Unreleased]
 
+## [0.4.5] - 2026-12-30
+
+The first step of editor support: errors while you type.
+
 ### Added
 
 - `venus lsp` starts a language server that shows the errors of a file in the editor while you type.
@@ -126,7 +130,8 @@ First release of Venus. It evaluates a single expression, from a file or in the 
 - `//` and `/* */` comments.
 - Syntax and runtime errors with the line number.
 
-[Unreleased]: https://github.com/freitaseric/venus-lang/compare/v0.4.4...HEAD
+[Unreleased]: https://github.com/freitaseric/venus-lang/compare/v0.4.5...HEAD
+[0.4.5]: https://github.com/freitaseric/venus-lang/compare/v0.4.4...v0.4.5
 [0.4.4]: https://github.com/freitaseric/venus-lang/compare/v0.4.3...v0.4.4
 [0.4.3]: https://github.com/freitaseric/venus-lang/compare/v0.4.2...v0.4.3
 [0.4.2]: https://github.com/freitaseric/venus-lang/compare/v0.4.1...v0.4.2
