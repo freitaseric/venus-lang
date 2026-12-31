@@ -10,6 +10,9 @@ repositories {
 }
 
 dependencies {
+    // After changing this version, run tools/generate_lsp_metadata.py.
+    implementation("org.eclipse.lsp4j:org.eclipse.lsp4j:1.0.0")
+
     testImplementation(platform("org.junit:junit-bom:6.0.0"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
@@ -32,7 +35,14 @@ application {
 }
 
 tasks.jar {
-    from("LICENSE") { into("META-INF") }
+    // One jar with the dependencies inside, to run with `java -jar` and to build the native executables.
+    from(configurations.runtimeClasspath.map { classpath -> classpath.map { zipTree(it) } }) {
+        exclude("module-info.class", "META-INF/MANIFEST.MF", "META-INF/versions/*/module-info.class")
+        // Signatures of the original jars do not match the merged one.
+        exclude("META-INF/*.SF", "META-INF/*.RSA", "META-INF/*.DSA", "about.html")
+    }
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    from(listOf("LICENSE", "THIRD-PARTY.txt")) { into("META-INF") }
     manifest {
         attributes("Main-Class" to application.mainClass)
     }

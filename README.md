@@ -100,6 +100,12 @@ A file whose first line starts with `#!` can run as a script. On macOS and Linux
 
 Use `--help` to see the options and `--version` to see the version.
 
+## Editor support
+
+`venus lsp` starts a language server, which talks over standard input and output. Editors that support the
+[Language Server Protocol](https://microsoft.github.io/language-server-protocol/) can run it to show syntax errors,
+and errors such as an unused local variable, while you type. There is no extension that does this setup for you yet.
+
 ## Native functions
 
 | Function        | Returns                                                                         |

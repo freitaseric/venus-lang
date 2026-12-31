@@ -41,12 +41,19 @@ jobs:
       - name: Compile and test
         run: ./gradlew test
 
+      # The jar holds Venus, its dependencies and the native-image metadata. The same file works on every platform.
+      - name: Build the jar
+        shell: bash
+        run: |
+          ./gradlew jar
+          cp build/libs/Venus-*.jar venus.jar
+
       # Default shell on purpose: Git Bash does not find native-image.cmd on Windows.
       # By default, x64 executables only start on CPUs with AVX2 (about 2013 or newer),
       # and macOS executables only start on the version that built them or newer.
       # The quotes keep PowerShell from splitting the argument at the dot.
       - name: Build the executable
-        run: native-image '-EMACOSX_DEPLOYMENT_TARGET=15.0' ${{ endsWith(matrix.target, 'x64') && '-march=compatibility' || '' }} -cp build/classes/java/main -o venus com.freitaseric.venus.Venus
+        run: native-image '-EMACOSX_DEPLOYMENT_TARGET=15.0' ${{ endsWith(matrix.target, 'x64') && '-march=compatibility' || '' }} -cp venus.jar -o venus com.freitaseric.venus.Venus
 
       - name: Check the oldest macOS that can run it
         if: runner.os == 'macOS'
@@ -59,14 +66,19 @@ jobs:
           ./venus example.venus | grep yes
           echo 'fun f() { f(); } f();' > overflow.venus
           { ./venus overflow.venus 2>&1 || true; } | grep 'Stack overflow.'
+          # The language server depends on reflection, which only fails in the executable.
+          send() { printf 'Content-Length: %d\r\n\r\n%s' "${#1}" "$1"; }
+          {
+            send '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"capabilities":{}}}'
+            send '{"jsonrpc":"2.0","method":"textDocument/didOpen","params":{"textDocument":{"uri":"file:///a.venus","languageId":"venus","version":1,"text":"print 1 +;"}}}'
+            send '{"jsonrpc":"2.0","id":2,"method":"shutdown"}'
+            send '{"jsonrpc":"2.0","method":"exit"}'
+          } | ./venus lsp | grep 'Expect expression.'
 
-      # The jar is the same on every platform, so only one of them builds it.
-      - name: Build the jar
+      # The jar is the same on every platform, so only one of them publishes it.
+      - name: Check the jar
         if: matrix.target == 'linux-x64'
-        run: |
-          ./gradlew jar
-          cp build/libs/Venus-*.jar venus.jar
-          java -jar venus.jar example.venus | grep yes
+        run: java -jar venus.jar example.venus | grep yes
 
       - name: Check that the version matches the tag
         if: github.ref_type == 'tag'
@@ -79,7 +91,7 @@ jobs:
         run: |
           exe=venus
           if [ "$RUNNER_OS" = Windows ]; then exe=venus.exe; fi
-          tar -czf "venus-${{ matrix.target }}.tar.gz" "$exe" LICENSE
+          tar -czf "venus-${{ matrix.target }}.tar.gz" "$exe" LICENSE THIRD-PARTY.txt
 
       - uses: actions/upload-artifact@v7
         with:

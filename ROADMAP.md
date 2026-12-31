@@ -33,7 +33,7 @@ This changes the error output, so the `.expected` files change with it.
 
 - [x] Check that an LSP library, such as LSP4J, works in the native executables. LSP4J 1.0.0 works, but all its classes
   must be registered for reflection, and its two proxy interfaces too.
-- [ ] `venus lsp`: a language server that reports the errors of the `Scanner`, the `Parser` and the `Resolver`.
+- [x] `venus lsp`: a language server that reports the errors of the `Scanner`, the `Parser` and the `Resolver`.
 - [ ] IntelliJ plugin, versioned on its own: it registers `.venus` files and starts `venus lsp`. Completion and go to
   definition come later.
 

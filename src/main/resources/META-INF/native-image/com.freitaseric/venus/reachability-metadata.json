@@ -1,0 +1,3967 @@
+{
+ "reflection": [
+  {
+   "type": {
+    "proxy": [
+     "org.eclipse.lsp4j.services.LanguageClient",
+     "org.eclipse.lsp4j.jsonrpc.Endpoint"
+    ]
+   }
+  },
+  {
+   "type": "org.eclipse.lsp4j.AbstractTextDocumentRegistrationAndWorkDoneProgressOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.AbstractWorkDoneProgressOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.AnnotatedTextEdit",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ApplyKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ApplyWorkspaceEditParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ApplyWorkspaceEditResponse",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CallHierarchyCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CallHierarchyIncomingCall",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CallHierarchyIncomingCallsParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CallHierarchyItem",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CallHierarchyOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CallHierarchyOutgoingCall",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CallHierarchyOutgoingCallsParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CallHierarchyPrepareParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CallHierarchyRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ChangeAnnotation",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ClientCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ClientInfo",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeAction",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeActionCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeActionContext",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeActionDisabled",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeActionKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeActionKindCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeActionKindDocumentation",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeActionLiteralSupportCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeActionOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeActionParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeActionRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeActionResolveSupportCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeActionTag",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeActionTagSupportCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeActionTriggerKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeLens",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeLensCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeLensOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeLensParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeLensRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeLensResolveSupportCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CodeLensWorkspaceCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.Color",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ColorInformation",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ColorPresentation",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ColorPresentationParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ColorProviderCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ColorProviderOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.Command",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionApplyKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionContext",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionItem",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionItemCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionItemDefaults",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionItemInsertTextModeSupportCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionItemKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionItemKindCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionItemLabelDetails",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionItemOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionItemResolveSupportCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionItemTag",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionItemTagSupportCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionList",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionListCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CompletionTriggerKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ConfigurationItem",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ConfigurationParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CreateFile",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CreateFileOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.CreateFilesParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DeclarationCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DeclarationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DeclarationParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DeclarationRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DefinitionCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DefinitionOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DefinitionParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DefinitionRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DeleteFile",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DeleteFileOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DeleteFilesParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.Diagnostic",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DiagnosticCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DiagnosticCodeDescription",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DiagnosticRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DiagnosticRelatedInformation",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DiagnosticServerCancellationData",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DiagnosticServerCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DiagnosticSeverity",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DiagnosticTag",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DiagnosticWorkspaceCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DiagnosticsTagSupport",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DidChangeConfigurationCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DidChangeConfigurationParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DidChangeNotebookDocumentParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DidChangeTextDocumentParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DidChangeWatchedFilesCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DidChangeWatchedFilesParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DidChangeWatchedFilesRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DidChangeWorkspaceFoldersParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DidCloseNotebookDocumentParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DidCloseTextDocumentParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DidOpenNotebookDocumentParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DidOpenTextDocumentParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DidSaveNotebookDocumentParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DidSaveTextDocumentParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentColorParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentDiagnosticParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentDiagnosticReport",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentDiagnosticReportKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentDiagnosticReportPartialResult",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentFilter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentFormattingOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentFormattingParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentFormattingRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentHighlight",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentHighlightCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentHighlightKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentHighlightOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentHighlightParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentHighlightRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentLink",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentLinkCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentLinkOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentLinkParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentLinkRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentOnTypeFormattingOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentOnTypeFormattingParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentOnTypeFormattingRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentRangeFormattingOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentRangeFormattingParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentRangeFormattingRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentRangesFormattingParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentSymbol",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentSymbolCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentSymbolOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentSymbolParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DocumentSymbolRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.DynamicRegistrationCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ExecuteCommandCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ExecuteCommandOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ExecuteCommandParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ExecuteCommandRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ExecutionSummary",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FailureHandlingKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FileChangeType",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FileCreate",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FileDelete",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FileEvent",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FileOperationFilter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FileOperationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FileOperationPattern",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FileOperationPatternKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FileOperationPatternOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FileOperationsServerCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FileOperationsWorkspaceCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FileRename",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FileSystemWatcher",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FiltersCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FoldingRange",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FoldingRangeCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FoldingRangeKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FoldingRangeKindSupportCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FoldingRangeProviderOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FoldingRangeRequestParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FoldingRangeSupportCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FoldingRangeWorkspaceCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FormattingCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FormattingOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.FullDocumentDiagnosticReport",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.GeneralClientCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.Hover",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.HoverCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.HoverOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.HoverParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.HoverRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ImplementationCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ImplementationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ImplementationParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ImplementationRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InitializeError",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InitializeErrorCode",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InitializeParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InitializeResult",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InitializedParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlayHint",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlayHintCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlayHintKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlayHintLabelPart",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlayHintParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlayHintRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlayHintResolveSupportCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlayHintWorkspaceCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineCompletionCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineCompletionContext",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineCompletionItem",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineCompletionList",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineCompletionParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineCompletionRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineCompletionTriggerKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineValue",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineValueCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineValueContext",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineValueEvaluatableExpression",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineValueParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineValueRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineValueText",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineValueVariableLookup",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InlineValueWorkspaceCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InsertReplaceEdit",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InsertReplaceRange",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InsertTextFormat",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.InsertTextMode",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.LinkedEditingRangeCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.LinkedEditingRangeOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.LinkedEditingRangeParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.LinkedEditingRangeRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.LinkedEditingRanges",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.Location",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.LocationLink",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.LogTraceParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.MarkdownCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.MarkedString",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.MarkupContent",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.MarkupKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.MessageActionItem",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.MessageParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.MessageType",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.Moniker",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.MonikerCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.MonikerKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.MonikerOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.MonikerParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.MonikerRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookCell",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookCellArrayChange",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookCellKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookCellTextDocumentFilter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookDocument",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookDocumentChangeEvent",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookDocumentChangeEventCellStructure",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookDocumentChangeEventCellTextContent",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookDocumentChangeEventCells",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookDocumentClientCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookDocumentFilter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookDocumentIdentifier",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookDocumentSyncClientCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookDocumentSyncOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookDocumentSyncRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookSelector",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.NotebookSelectorCell",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.OnTypeFormattingCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ParameterInformation",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ParameterInformationCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.PartialResultParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.Position",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.PositionEncodingKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.PrepareRenameDefaultBehavior",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.PrepareRenameParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.PrepareRenameResult",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.PrepareSupportDefaultBehavior",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.PreviousResultId",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ProgressParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.PublishDiagnosticsCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.PublishDiagnosticsParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.Range",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.RangeFormattingCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ReferenceContext",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ReferenceOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ReferenceParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ReferenceRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ReferencesCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.Registration",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.RegistrationParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.RegularExpressionsCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.RelatedFullDocumentDiagnosticReport",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.RelatedUnchangedDocumentDiagnosticReport",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.RelativePattern",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.RenameCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.RenameFile",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.RenameFileOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.RenameFilesParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.RenameOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.RenameParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ResourceOperation",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ResourceOperationKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SaveOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SelectedCompletionInfo",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SelectionRange",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SelectionRangeCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SelectionRangeOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SelectionRangeParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SelectionRangeRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokenModifiers",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokenTypes",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokens",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokensCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokensClientCapabilitiesRequests",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokensClientCapabilitiesRequestsFull",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokensDelta",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokensDeltaParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokensDeltaPartialResult",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokensEdit",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokensLegend",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokensParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokensPartialResult",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokensRangeParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokensServerFull",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokensWithRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SemanticTokensWorkspaceCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ServerCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ServerInfo",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SetTraceParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ShowDocumentCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ShowDocumentParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ShowDocumentResult",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.ShowMessageRequestParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SignatureHelp",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SignatureHelpCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SignatureHelpContext",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SignatureHelpOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SignatureHelpParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SignatureHelpRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SignatureHelpTriggerKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SignatureInformation",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SignatureInformationCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SnippetTextEdit",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.StaleRequestCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.StaticRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.StringValue",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.StringValueKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SymbolCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SymbolInformation",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SymbolKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SymbolKindCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SymbolTag",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SymbolTagSupportCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.SynchronizationCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentChangeRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentClientCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentContentCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentContentChangeEvent",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentContentParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentContentRefreshParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentContentRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentContentResult",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentEdit",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentIdentifier",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentItem",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentPositionAndWorkDoneProgressAndPartialResultParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentPositionAndWorkDoneProgressParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentPositionParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentSaveReason",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentSaveRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentServerCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentSyncKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextDocumentSyncOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TextEdit",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TokenFormat",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TraceValue",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TypeDefinitionCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TypeDefinitionOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TypeDefinitionParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TypeDefinitionRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TypeHierarchyCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TypeHierarchyItem",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TypeHierarchyPrepareParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TypeHierarchyRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TypeHierarchySubtypesParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.TypeHierarchySupertypesParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.UnchangedDocumentDiagnosticReport",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.UniquenessLevel",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.Unregistration",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.UnregistrationParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.VersionedNotebookDocumentIdentifier",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.VersionedTextDocumentIdentifier",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WatchKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WillSaveTextDocumentParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WindowClientCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WindowShowMessageRequestActionItemCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WindowShowMessageRequestCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkDoneProgressAndPartialResultParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkDoneProgressBegin",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkDoneProgressCancelParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkDoneProgressCreateParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkDoneProgressEnd",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkDoneProgressKind",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkDoneProgressNotification",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkDoneProgressOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkDoneProgressParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkDoneProgressReport",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceClientCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceDiagnosticParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceDiagnosticReport",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceDiagnosticReportPartialResult",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceDocumentDiagnosticReport",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceEdit",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceEditCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceEditChangeAnnotationSupportCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceEditMetadata",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceFolder",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceFoldersChangeEvent",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceFoldersOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceFullDocumentDiagnosticReport",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceServerCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceSymbol",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceSymbolLocation",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceSymbolOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceSymbolParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceSymbolRegistrationOptions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceSymbolResolveSupportCapabilities",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.WorkspaceUnchangedDocumentDiagnosticReport",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.CodeActionResponseAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.CodeActionResponseAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.CompletionItemDefaultsEditRangeTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.CompletionItemDefaultsEditRangeTypeAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.CompletionItemTextEditTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.CompletionItemTextEditTypeAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.DocumentChangeListAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.DocumentChangeListAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.DocumentDiagnosticReportTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.DocumentDiagnosticReportTypeAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.DocumentSymbolResponseAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.DocumentSymbolResponseAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.HoverTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.HoverTypeAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.HoverTypeAdapter$2",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.HoverTypeAdapter$3",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.HoverTypeAdapter$Factory",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.InitializeParamsTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.InitializeParamsTypeAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.InitializeParamsTypeAdapter$2",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.InitializeParamsTypeAdapter$Factory",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.InlineValueResponseAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.InlineValueResponseAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.InlineValueResponseAdapter$2",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.LocationLinkListAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.LocationLinkListAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.PrepareRenameResponseAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.PrepareRenameResponseAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.PrepareRenameResponseAdapter$2",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.ProgressNotificationAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.ProgressNotificationAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.ResourceOperationTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.ResourceOperationTypeAdapter$InnerResourceOperationTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.SemanticTokensFullDeltaResponseAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.SemanticTokensFullDeltaResponseAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.SymbolInformationTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.SymbolInformationTypeAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.SymbolInformationTypeAdapter$Factory",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.TextEditListAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.TextEditListAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.VersionedTextDocumentIdentifierTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.VersionedTextDocumentIdentifierTypeAdapter$Factory",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.WorkDoneProgressNotificationAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.WorkDoneProgressNotificationAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.WorkDoneProgressNotificationAdapter$Factory",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.WorkspaceDocumentDiagnosticReportListAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.WorkspaceDocumentDiagnosticReportListAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.WorkspaceSymbolLocationTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.WorkspaceSymbolLocationTypeAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.WorkspaceSymbolResponseAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.adapters.WorkspaceSymbolResponseAdapter$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.CancelChecker",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.CompletableFutures",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.CompletableFutures$FutureCancelChecker",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.Endpoint",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.JsonRpcException",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.JsonRpcRequestFuture",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.Launcher",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.Launcher$Builder",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.MessageConsumer",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.MessageIssueException",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.MessageIssueHandler",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.MessageProducer",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.MessageTracer",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.ProtocolDeprecated",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.ProtocolDraft",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.ProtocolSince",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.RemoteEndpoint",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.RemoteEndpoint$PendingRequestInfo",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.ResponseErrorException",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.StandardLauncher",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.TracingMessageConsumer",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.TracingMessageConsumer$RequestMetadata",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.JsonRpcMethod",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.JsonRpcMethodProvider",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.MessageConstants",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.MessageJsonHandler",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.MethodProvider",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.ResponseJsonAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.StreamMessageConsumer",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer$Headers",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.CollectionTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.CollectionTypeAdapter$Factory",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.EitherTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.EitherTypeAdapter$EitherTypeArgument",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.EitherTypeAdapter$Factory",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.EitherTypeAdapter$ListChecker",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.EitherTypeAdapter$PropertyChecker",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.EnumTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.EnumTypeAdapter$Factory",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.JsonElementTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.JsonElementTypeAdapter$Factory",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.MessageTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.MessageTypeAdapter$Factory",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.ThrowableTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.ThrowableTypeAdapter$Factory",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.TupleTypeAdapters",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.TupleTypeAdapters$TwoTypeAdapter",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.TupleTypeAdapters$TwoTypeAdapterFactory",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.TypeUtils",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.json.adapters.TypeUtils$ParameterizedTypeImpl",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.messages.CancelParams",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.messages.Either",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.messages.Either3",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.messages.IdentifiableMessage",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.messages.Message",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.messages.MessageIssue",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.messages.NotificationMessage",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.messages.RequestMessage",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.messages.ResponseError",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.messages.ResponseErrorCode",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.messages.ResponseMessage",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.messages.Tuple",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.messages.Tuple$Two",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.services.AnnotationUtil",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.services.AnnotationUtil$DelegateInfo",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.services.AnnotationUtil$MethodInfo",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.services.EndpointProxy",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.services.JsonDelegate",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.services.JsonNotification",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.services.JsonRequest",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.services.JsonSegment",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.services.ServiceEndpoints",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.util.LimitedInputStream",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.util.Preconditions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.util.ToStringBuilder",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.util.ToStringBuilder$IndentationAwareStringBuilder",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.util.ToStringBuilder$Part",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.util.ToStringBuilder$ToStringContext",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.util.ToStringBuilder$ToStringContext$1",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.validation.NonNull",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.jsonrpc.validation.ReflectiveMessageValidator",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.launch.LSPLauncher",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.launch.LSPLauncher$Builder",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.services.LanguageClient",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.services.LanguageClientAware",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.services.LanguageClientExtensions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.services.LanguageServer",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.services.NotebookDocumentService",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.services.TextDocumentService",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.services.WorkspaceService",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.util.DocumentSymbols",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.util.DocumentSymbols$BreadthFirstIterator",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.util.DocumentSymbols$DocumentSymbolIterator",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.util.Positions",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  },
+  {
+   "type": "org.eclipse.lsp4j.util.Ranges",
+   "allDeclaredFields": true,
+   "allDeclaredMethods": true,
+   "allDeclaredConstructors": true,
+   "unsafeAllocated": true
+  }
+ ]
+}

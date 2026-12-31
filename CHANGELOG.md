@@ -5,6 +5,10 @@ All notable changes to Venus are listed here. The format is based on
 
 ## [Unreleased]
 
+### Added
+
+- `venus lsp` starts a language server that shows the errors of a file in the editor while you type.
+
 ## [0.4.4] - 2026-12-30
 
 Error messages that show where the error happened.

@@ -10,8 +10,9 @@ import java.util.List;
 public class Venus {
     private static final String USAGE = """
             Usage: venus [script]
+                   venus lsp
             
-            Without a script, starts the REPL.
+            Without a script, starts the REPL. With lsp, starts the language server for editors.
             
             Options:
               -h, --help     Show this help
@@ -30,6 +31,7 @@ public class Venus {
             switch (args[0]) {
                 case "-h", "--help" -> IO.println(USAGE);
                 case "-V", "--version" -> IO.println("Venus " + Version.VALUE);
+                case "lsp" -> System.exit(LspServer.serve());
                 case String arg when arg.startsWith("-") -> usageError("Unknown option '" + arg + "'.");
                 default -> runFile(args[0]);
             }
