@@ -1,1 +1,3 @@
 Error at '=': Invalid assignment target.
+a + b = 1;
+      ^

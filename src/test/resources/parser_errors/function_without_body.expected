@@ -1,1 +1,3 @@
 Error at 'print': Expect '{' before function body.
+fun f() print 1;
+        ^

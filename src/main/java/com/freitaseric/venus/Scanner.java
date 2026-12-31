@@ -37,13 +37,14 @@ public class Scanner {
     private int line = 1;
     private int start = 0;
     private int current = 0;
+    // Index of the first character of the current line.
+    private int lineStart = 0;
+    // Where the token being scanned begins.
+    private int startLine = 1;
+    private int startColumn = 1;
 
     Scanner(String source) {
         this.source = source;
-    }
-
-    private boolean isAtEnd() {
-        return current >= source.length();
     }
 
     List<Token> scanTokens() {
@@ -53,11 +54,36 @@ public class Scanner {
 
         while (!isAtEnd()) {
             start = current;
+            startLine = line;
+            startColumn = column(start);
             scanToken();
         }
 
-        tokens.add(new Token(EOF, "", null, line));
+        addEof();
         return tokens;
+    }
+
+    // Placed after the last visible character, so that "at end" errors do not point at an empty line.
+    private void addEof() {
+        String code = source.stripTrailing();
+        int lastLine = (int) code.chars().filter(c -> c == '\n').count() + 1;
+        int column = code.length() - code.lastIndexOf('\n');
+        tokens.add(new Token(EOF, "", null, lastLine, column, source));
+    }
+
+    private boolean isAtEnd() {
+        return current >= source.length();
+    }
+
+    // Call right after consuming a '\n'.
+    private void newLine() {
+        line++;
+        lineStart = current;
+    }
+
+    // Columns start at 1.
+    private int column(int index) {
+        return index - lineStart + 1;
     }
 
     private void scanToken() {
@@ -125,7 +151,7 @@ public class Scanner {
             case '\t':
                 break;
             case '\n':
-                line++;
+                newLine();
                 break;
             case '"':
                 string();
@@ -139,7 +165,7 @@ public class Scanner {
                 } else {
                     int codePoint = source.codePointAt(start);
                     current = start + Character.charCount(codePoint);
-                    Venus.error(line, "Unexpected character '" + Character.toString(codePoint) + "'.");
+                    error("Unexpected character '" + Character.toString(codePoint) + "'.");
                 }
                 break;
         }
@@ -147,12 +173,11 @@ public class Scanner {
 
     private void string() {
         while (peek() != '"' && !isAtEnd()) {
-            if (peek() == '\n') line++;
-            advance();
+            if (advance() == '\n') newLine();
         }
 
         if (isAtEnd()) {
-            Venus.error(line, "Unterminated string literal.");
+            error("Unterminated string literal.");
             return;
         }
 
@@ -184,12 +209,11 @@ public class Scanner {
 
     private void blockComment() {
         while (!(peek() == '*' && peekNext() == '/') && !isAtEnd()) {
-            if (peek() == '\n') line++;
-            advance();
+            if (advance() == '\n') newLine();
         }
 
         if (isAtEnd()) {
-            Venus.error(line, "Unterminated block comment.");
+            error("Unterminated block comment.");
             return;
         }
 
@@ -226,7 +250,12 @@ public class Scanner {
 
     private void addToken(TokenType type, Object literal) {
         String text = source.substring(start, current);
-        tokens.add(new Token(type, text, literal, line));
+        tokens.add(new Token(type, text, literal, startLine, startColumn, source));
+    }
+
+    // Reports where the token being scanned begins.
+    private void error(String message) {
+        Venus.error(source, startLine, startColumn, message);
     }
 
     private boolean isAlpha(char c) {

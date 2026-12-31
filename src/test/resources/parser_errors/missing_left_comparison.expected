@@ -1,4 +1,12 @@
 Error at '<': Missing left-hand operand.
+< 1, <= 2, > 3, >= 4;
+^
 Error at '<=': Missing left-hand operand.
+< 1, <= 2, > 3, >= 4;
+     ^
 Error at '>': Missing left-hand operand.
+< 1, <= 2, > 3, >= 4;
+           ^
 Error at '>=': Missing left-hand operand.
+< 1, <= 2, > 3, >= 4;
+                ^

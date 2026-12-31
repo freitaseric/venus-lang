@@ -1,1 +1,3 @@
 Error at 'print': Expect ')' after while condition.
+while (true print 1;
+            ^

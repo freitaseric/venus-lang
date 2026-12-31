@@ -82,11 +82,13 @@ public class Venus {
 
     static void runtimeError(RuntimeError error) {
         System.err.println(error.getMessage() + "\n[line " + error.token.line() + "]");
+        showSource(error.token.source(), error.token.line(), error.token.column());
         hadRuntimeError = true;
     }
 
-    static void error(int line, String message) {
+    static void error(String source, int line, int column, String message) {
         report(line, "", message);
+        showSource(source, line, column);
     }
 
     static void error(Token token, String message) {
@@ -95,6 +97,16 @@ public class Venus {
         } else {
             report(token.line(), " at '" + token.lexeme() + "'", message);
         }
+        showSource(token.source(), token.line(), token.column());
+    }
+
+    // Prints the line of code and a ^ under the column.
+    private static void showSource(String source, int line, int column) {
+        String text = source.lines().skip(line - 1).findFirst().orElse("");
+        // Tabs are kept, so that the ^ stays aligned.
+        String padding = text.substring(0, column - 1).replaceAll("[^\t]", " ");
+        System.err.println(text);
+        System.err.println(padding + "^");
     }
 
     private static void report(int line, String where, String message) {

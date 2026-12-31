@@ -1,2 +1,6 @@
 Error at '*': Missing left-hand operand.
+* 3 + / 4;
+^
 Error at '/': Missing left-hand operand.
+* 3 + / 4;
+      ^

@@ -1,3 +1,9 @@
 Error at 'd': Local variable is never used.
+{ var b; var a; var c; { var d; } print a; }
+                             ^
 Error at 'b': Local variable is never used.
+{ var b; var a; var c; { var d; } print a; }
+      ^
 Error at 'c': Local variable is never used.
+{ var b; var a; var c; { var d; } print a; }
+                    ^

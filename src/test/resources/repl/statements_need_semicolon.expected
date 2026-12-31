@@ -1,2 +1,6 @@
 [line 1] Error at end: Expect ';' after value.
+print 3
+       ^
 [line 1] Error at end: Expect ';' after variable declaration.
+var b = 2
+         ^

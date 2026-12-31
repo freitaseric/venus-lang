@@ -1,2 +1,6 @@
 Error at ';': Expect expression.
+{ print 1 +; print 2; }
+           ^
 Error at '2': Expect ';' after expression.
+1 2;
+  ^

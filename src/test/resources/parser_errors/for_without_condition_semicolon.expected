@@ -1,1 +1,3 @@
 Error at ')': Expect ';' after loop condition.
+for (; true) print 1;
+           ^

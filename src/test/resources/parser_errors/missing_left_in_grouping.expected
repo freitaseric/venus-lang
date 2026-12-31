@@ -1,1 +1,3 @@
 Error at '*': Missing left-hand operand.
+(* 1) + 2;
+ ^

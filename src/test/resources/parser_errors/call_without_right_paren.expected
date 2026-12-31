@@ -1,1 +1,3 @@
 Error at ';': Expect ')' after arguments.
+f(1, 2;
+      ^

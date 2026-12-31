@@ -1,1 +1,3 @@
 Error at '{': Expect '(' after function name.
+fun f {}
+      ^

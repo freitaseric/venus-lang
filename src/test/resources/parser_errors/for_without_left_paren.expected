@@ -1,1 +1,3 @@
 Error at 'true': Expect '(' after 'for'.
+for true) print 1;
+    ^

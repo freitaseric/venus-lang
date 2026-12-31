@@ -1,2 +1,4 @@
 Undefined variable 'a'.
 [line 2]
+{ a = 2; }
+  ^

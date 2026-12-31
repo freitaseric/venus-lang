@@ -1,1 +1,3 @@
 Error at 'break': Can't use 'break' outside of a loop.
+while (true) { var f = fun () { break; }; f(); }
+                                ^

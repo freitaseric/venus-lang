@@ -1,2 +1,4 @@
 Operands must be numbers.
 [line 1]
+"a" - 1;
+    ^

@@ -1,1 +1,3 @@
 Error at 'f': Local variable is never used.
+{ fun f() {} }
+      ^

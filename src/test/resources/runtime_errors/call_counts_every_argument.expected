@@ -1,2 +1,4 @@
 Expected 0 arguments but got 2.
 [line 1]
+clock(1, 2);
+          ^

@@ -1,1 +1,3 @@
 Error at end: Expect ';' after variable declaration.
+var a = 1
+         ^

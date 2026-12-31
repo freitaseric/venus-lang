@@ -1,1 +1,3 @@
 Error at 'a': Local variable is never used.
+{ var a = 1; { var a = 2; print a; } }
+      ^

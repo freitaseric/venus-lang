@@ -1,2 +1,4 @@
 num expects a string.
 [line 2]
+num(true);
+        ^

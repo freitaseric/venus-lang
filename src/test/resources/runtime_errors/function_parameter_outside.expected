@@ -1,2 +1,4 @@
 Undefined variable 'a'.
 [line 3]
+print a;
+      ^

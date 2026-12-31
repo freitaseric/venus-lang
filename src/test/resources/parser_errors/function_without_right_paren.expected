@@ -1,1 +1,3 @@
 Error at '{': Expect ')' after parameters.
+fun f(a {}
+        ^

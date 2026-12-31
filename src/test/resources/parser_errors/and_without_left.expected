@@ -1,1 +1,3 @@
 Error at 'and': Expect expression.
+and 1;
+^

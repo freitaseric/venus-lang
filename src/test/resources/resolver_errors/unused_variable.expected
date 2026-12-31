@@ -1,1 +1,3 @@
 Error at 'a': Local variable is never used.
+fun f() { var a = 1; }
+              ^

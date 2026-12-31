@@ -1,1 +1,3 @@
 Error at 'print': Expect ';' after expression.
+print 2;
+^

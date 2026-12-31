@@ -5,6 +5,14 @@ All notable changes to Venus are listed here. The format is based on
 
 ## [Unreleased]
 
+### Added
+
+- Syntax and runtime errors show the line of code, with a `^` under the place of the error.
+
+### Changed
+
+- An error at a string that spans several lines reports the line where the string starts, not where it ends.
+
 ## [0.4.3] - 2026-12-30
 
 Native functions to read input and convert values.

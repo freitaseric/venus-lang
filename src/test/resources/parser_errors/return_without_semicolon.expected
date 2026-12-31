@@ -1,2 +1,6 @@
 Error at '}': Expect ';' after return value.
+fun f() { return 1 }
+                   ^
 Error at end: Expect '}' after block.
+fun f() { return 1 }
+                    ^

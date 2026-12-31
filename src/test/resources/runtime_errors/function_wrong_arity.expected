@@ -1,2 +1,4 @@
 Expected 2 arguments but got 1.
 [line 2]
+add(1);
+     ^

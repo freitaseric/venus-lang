@@ -1,1 +1,3 @@
 Error at 'else': Expect expression.
+else print 1;
+^

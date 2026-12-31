@@ -1,1 +1,3 @@
 Error at 'print': Expect ')' after if condition.
+if (true print 1;
+         ^

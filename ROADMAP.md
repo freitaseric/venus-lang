@@ -21,8 +21,8 @@ What comes next for Venus: native functions and a better developer experience in
 
 ## 0.4.4: error messages
 
-- [ ] Keep the column in `Token`, computed in `Scanner`.
-- [ ] Show the line of code with a `^`, in syntax and runtime errors.
+- [x] Keep the column in `Token`, computed in `Scanner`.
+- [x] Show the line of code with a `^`, in syntax and runtime errors.
 - [ ] Show the call stack in runtime errors.
 - [ ] Collect syntax and resolver errors in a list, with line and column, instead of only printing them.
 - [ ] Let the `Resolver` run without an `Interpreter`.

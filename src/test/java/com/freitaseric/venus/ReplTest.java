@@ -38,7 +38,7 @@ class ReplTest {
         Path script = Files.writeString(directory.resolve("script.venus"), "1 + 2");
         Process process = venus(script, script.toString());
 
-        assertEquals(List.of("[line 1] Error at end: Expect ';' after expression."), process.inputReader().readAllLines());
+        assertEquals(List.of("[line 1] Error at end: Expect ';' after expression.", "1 + 2", "     ^"), process.inputReader().readAllLines());
         assertEquals(65, process.waitFor());
     }
 
