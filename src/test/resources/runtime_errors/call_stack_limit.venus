@@ -1,0 +1,5 @@
+fun down(n) {
+  if (n == 0) return -nil;
+  return down(n - 1);
+}
+down(12);

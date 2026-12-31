@@ -2,3 +2,14 @@ Stack overflow.
 [line 2]
   f();
     ^
+  in <fn f/0>, called at line 2
+  in <fn f/0>, called at line 2
+  in <fn f/0>, called at line 2
+  in <fn f/0>, called at line 2
+  in <fn f/0>, called at line 2
+  in <fn f/0>, called at line 2
+  in <fn f/0>, called at line 2
+  in <fn f/0>, called at line 2
+  in <fn f/0>, called at line 2
+  in <fn f/0>, called at line 2
+  ...

@@ -8,6 +8,7 @@ All notable changes to Venus are listed here. The format is based on
 ### Added
 
 - Syntax and runtime errors show the line of code, with a `^` under the place of the error.
+- Runtime errors inside functions show the calls that led to them, up to ten.
 
 ### Changed
 

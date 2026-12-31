@@ -1,19 +1,17 @@
 package com.freitaseric.venus;
 
+import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Stack;
 
 class Resolver implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
-    private final Interpreter interpreter;
+    // How many scopes up each local variable is, and its position there. Read by the interpreter.
+    final Map<Expr, Slot> locals = new HashMap<>();
     private final Stack<Map<String, Local>> scopes = new Stack<>();
     private FunctionType currentFunction = FunctionType.NONE;
     private int loopDepth = 0;
-
-    Resolver(Interpreter interpreter) {
-        this.interpreter = interpreter;
-    }
 
     void resolve(List<Stmt> statements) {
         for (Stmt statement : statements) {
@@ -184,7 +182,7 @@ class Resolver implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
         for (int i = scopes.size() - 1; i >= 0; i--) {
             Local local = scopes.get(i).get(name.lexeme());
             if (local != null) {
-                interpreter.resolve(expr, scopes.size() - 1 - i, local.index);
+                locals.put(expr, new Slot(scopes.size() - 1 - i, local.index));
                 return local;
             }
         }
@@ -236,6 +234,9 @@ class Resolver implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     private void define(Token name) {
         if (scopes.isEmpty()) return;
         scopes.peek().get(name.lexeme()).defined = true;
+    }
+
+    record Slot(int distance, int index) {
     }
 
     private enum FunctionType {NONE, FUNCTION}

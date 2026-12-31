@@ -1,0 +1,6 @@
+Operands must be numbers.
+[line 2]
+  return text / 2;
+              ^
+  in <fn half/1>, called at line 5
+  in <fn main/0>, called at line 7

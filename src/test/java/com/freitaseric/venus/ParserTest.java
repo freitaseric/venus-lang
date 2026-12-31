@@ -36,7 +36,7 @@ class ParserTest {
     @MethodSource("cases")
     void parses(String name) throws IOException {
         // Clean errors before start
-        Venus.hadError = false;
+        Venus.errors.clear();
 
         String source = Files.readString(CASES.resolve(name + ".venus"));
         List<String> expected = Files.readAllLines(CASES.resolve(name + ".expected"));
@@ -46,7 +46,7 @@ class ParserTest {
         Parser parser = new Parser(tokens);
         List<Stmt> statements = parser.parse();
 
-        assertFalse(Venus.hadError);
+        assertEquals(List.of(), Venus.errors);
         assertEquals(expected, statements.stream().map(new AstPrinter()::print).toList());
     }
 
@@ -63,8 +63,10 @@ class ParserTest {
         PrintStream originalErr = System.err;
         ByteArrayOutputStream captured = new ByteArrayOutputStream();
         System.setErr(new PrintStream(captured, true));
+        Venus.errors.clear();
         try {
             code.run();
+            Venus.printErrors();
         } finally {
             System.setErr(originalErr);
         }

@@ -23,9 +23,9 @@ What comes next for Venus: native functions and a better developer experience in
 
 - [x] Keep the column in `Token`, computed in `Scanner`.
 - [x] Show the line of code with a `^`, in syntax and runtime errors.
-- [ ] Show the call stack in runtime errors.
-- [ ] Collect syntax and resolver errors in a list, with line and column, instead of only printing them.
-- [ ] Let the `Resolver` run without an `Interpreter`.
+- [x] Show the call stack in runtime errors.
+- [x] Collect syntax and resolver errors in a list, with line and column, instead of only printing them.
+- [x] Let the `Resolver` run without an `Interpreter`.
 
 This changes the error output, so the `.expected` files change with it.
 

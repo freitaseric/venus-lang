@@ -7,7 +7,7 @@ import java.util.Map;
 
 public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     final Environment globals = new Environment();
-    private final Map<Expr, Slot> locals = new HashMap<>();
+    private final Map<Expr, Resolver.Slot> locals = new HashMap<>();
     private Environment environment = globals;
 
     Interpreter() {
@@ -38,8 +38,8 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
         }
     }
 
-    void resolve(Expr expr, int distance, int index) {
-        locals.put(expr, new Slot(distance, index));
+    void addLocals(Map<Expr, Resolver.Slot> resolved) {
+        locals.putAll(resolved);
     }
 
     @Override
@@ -159,6 +159,9 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
             throw new RuntimeError(expr.paren, "Stack overflow.");
         } catch (NativeError e) {
             throw new RuntimeError(expr.paren, e.getMessage());
+        } catch (RuntimeError e) {
+            e.trace.add(new Frame(function, expr.paren.line()));
+            throw e;
         }
     }
 
@@ -171,7 +174,7 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     public Object visitAssignExpr(Expr.Assign expr) {
         Object value = evaluate(expr.value);
 
-        Slot slot = locals.get(expr);
+        Resolver.Slot slot = locals.get(expr);
         if (slot != null) {
             environment.assignAt(slot.distance(), slot.index(), value);
         } else {
@@ -286,7 +289,7 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     }
 
     private Object lookUpVariable(Token name, Expr expr) {
-        Slot slot = locals.get(expr);
+        Resolver.Slot slot = locals.get(expr);
         if (slot != null) {
             return environment.getAt(slot.distance(), slot.index());
         } else {
@@ -316,8 +319,5 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     private void checkNumberOperands(Token operator, Object left, Object right) {
         if (left instanceof Double && right instanceof Double) return;
         throw new RuntimeError(operator, "Operands must be numbers.");
-    }
-
-    private record Slot(int distance, int index) {
     }
 }

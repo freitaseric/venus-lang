@@ -70,12 +70,14 @@ class InterpreterTest {
 
     private static Output run(Interpreter interpreter, String source) {
         // Clean errors before start
-        Venus.hadError = false;
+        Venus.errors.clear();
         Venus.hadRuntimeError = false;
 
         List<Stmt> statements = new Parser(new Scanner(source).scanTokens()).parse();
-        new Resolver(interpreter).resolve(statements);
-        assertFalse(Venus.hadError);
+        Resolver resolver = new Resolver();
+        resolver.resolve(statements);
+        interpreter.addLocals(resolver.locals);
+        assertEquals(List.of(), Venus.errors);
 
         PrintStream originalOut = System.out;
         PrintStream originalErr = System.err;

@@ -1,0 +1,15 @@
+Operand must be a number.
+[line 2]
+  if (n == 0) return -nil;
+                     ^
+  in <fn down/1>, called at line 3
+  in <fn down/1>, called at line 3
+  in <fn down/1>, called at line 3
+  in <fn down/1>, called at line 3
+  in <fn down/1>, called at line 3
+  in <fn down/1>, called at line 3
+  in <fn down/1>, called at line 3
+  in <fn down/1>, called at line 3
+  in <fn down/1>, called at line 3
+  in <fn down/1>, called at line 3
+  ...

@@ -8,6 +8,16 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class ScannerTest {
     @Test
+    void errorsAreCollectedWithLineAndColumn() {
+        Venus.errors.clear();
+        new Scanner("var a;\n  @ #").scanTokens();
+
+        assertEquals(List.of("2:3", "2:5"),
+                Venus.errors.stream().map(error -> error.line() + ":" + error.column()).toList());
+        Venus.errors.clear();
+    }
+
+    @Test
     void tokensKnowWhereTheyStart() {
         String source = """
                 #!/usr/bin/env venus

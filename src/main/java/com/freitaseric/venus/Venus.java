@@ -4,6 +4,7 @@ import java.io.IOException;
 import java.nio.charset.Charset;
 import java.nio.file.Files;
 import java.nio.file.Paths;
+import java.util.ArrayList;
 import java.util.List;
 
 public class Venus {
@@ -17,7 +18,7 @@ public class Venus {
               -V, --version  Show the version""";
 
     private static final Interpreter interpreter = new Interpreter();
-    static boolean hadError = false;
+    static final List<SyntaxError> errors = new ArrayList<>();
     static boolean hadRuntimeError = false;
 
     static void main(String[] args) throws IOException {
@@ -50,7 +51,7 @@ public class Venus {
             return;
         }
         run(new String(bytes, Charset.defaultCharset()), false);
-        if (hadError) System.exit(65);
+        if (!errors.isEmpty()) System.exit(65);
         if (hadRuntimeError) System.exit(70);
     }
 
@@ -60,7 +61,7 @@ public class Venus {
             String line = IO.readln("> ");
             if (line == null) break;
             run(line, true);
-            hadError = false;
+            errors.clear();
         }
     }
 
@@ -70,34 +71,43 @@ public class Venus {
         Parser parser = new Parser(tokens, repl);
         List<Stmt> statements = parser.parse();
 
-        if (hadError) return;
+        Resolver resolver = new Resolver();
+        // The resolver would only add noise to the errors of a broken tree.
+        if (errors.isEmpty()) resolver.resolve(statements);
 
-        Resolver resolver = new Resolver(interpreter);
-        resolver.resolve(statements);
+        if (!errors.isEmpty()) {
+            printErrors();
+            return;
+        }
 
-        if (hadError) return;
-
+        interpreter.addLocals(resolver.locals);
         interpreter.interpret(statements);
     }
 
     static void runtimeError(RuntimeError error) {
         System.err.println(error.getMessage() + "\n[line " + error.token.line() + "]");
         showSource(error.token.source(), error.token.line(), error.token.column());
+        for (Frame frame : error.trace.subList(0, Math.min(error.trace.size(), 10))) {
+            System.err.println("  in " + frame.function() + ", called at line " + frame.line());
+        }
+        if (error.trace.size() > 10) System.err.println("  ...");
         hadRuntimeError = true;
     }
 
     static void error(String source, int line, int column, String message) {
-        report(line, "", message);
-        showSource(source, line, column);
+        errors.add(new SyntaxError(line, column, "", message, source));
     }
 
     static void error(Token token, String message) {
-        if (token.type() == TokenType.EOF) {
-            report(token.line(), " at end", message);
-        } else {
-            report(token.line(), " at '" + token.lexeme() + "'", message);
+        String where = token.type() == TokenType.EOF ? " at end" : " at '" + token.lexeme() + "'";
+        errors.add(new SyntaxError(token.line(), token.column(), where, message, token.source()));
+    }
+
+    static void printErrors() {
+        for (SyntaxError error : errors) {
+            System.err.println("[line " + error.line() + "] Error" + error.where() + ": " + error.message());
+            showSource(error.source(), error.line(), error.column());
         }
-        showSource(token.source(), token.line(), token.column());
     }
 
     // Prints the line of code and a ^ under the column.
@@ -107,10 +117,5 @@ public class Venus {
         String padding = text.substring(0, column - 1).replaceAll("[^\t]", " ");
         System.err.println(text);
         System.err.println(padding + "^");
-    }
-
-    private static void report(int line, String where, String message) {
-        System.err.println("[line " + line + "] Error" + where + ": " + message);
-        hadError = true;
     }
 }

@@ -1,0 +1,7 @@
+fun half(text) {
+  return text / 2;
+}
+fun main() {
+  return half("ten");
+}
+main();
