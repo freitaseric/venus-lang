@@ -5,6 +5,10 @@ All notable changes to Venus are listed here. The format is based on
 
 ## [Unreleased]
 
+## [0.4.7] - 2027-01-01
+
+Line editing in the REPL, and numbers printed in full.
+
 ### Added
 
 - The arrow keys edit the line in the REPL and bring back previous lines.
@@ -151,7 +155,8 @@ First release of Venus. It evaluates a single expression, from a file or in the 
 - `//` and `/* */` comments.
 - Syntax and runtime errors with the line number.
 
-[Unreleased]: https://github.com/freitaseric/venus-lang/compare/v0.4.6...HEAD
+[Unreleased]: https://github.com/freitaseric/venus-lang/compare/v0.4.7...HEAD
+[0.4.7]: https://github.com/freitaseric/venus-lang/compare/v0.4.6...v0.4.7
 [0.4.6]: https://github.com/freitaseric/venus-lang/compare/v0.4.5...v0.4.6
 [0.4.5]: https://github.com/freitaseric/venus-lang/compare/v0.4.4...v0.4.5
 [0.4.4]: https://github.com/freitaseric/venus-lang/compare/v0.4.3...v0.4.4
