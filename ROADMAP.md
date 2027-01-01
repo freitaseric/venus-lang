@@ -39,7 +39,7 @@ This changes the error output, so the `.expected` files change with it.
 
 ## 0.4.6: REPL and more native functions
 
-- [ ] Multiple lines: if the only error is at the end of the code, the REPL shows `...` and keeps reading.
+- [x] Multiple lines: if the only error is at the end of the code, the REPL shows `...` and keeps reading.
 - [ ] Math: `sqrt`, `floor`, `abs` and `random`.
 - [ ] Text: `len` and `substring`.
 

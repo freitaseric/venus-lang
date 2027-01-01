@@ -1,5 +1,5 @@
-[line 1] Error at end: Expect expression.
-1 +
+[line 1] Error at ';': Expect expression.
+1 +;
    ^
 Operand must be a number.
 [line 1]

@@ -1,0 +1,12 @@
+3
+two
+lines
+5
+[line 2] Error at ';': Expect expression.
+;
+^
+7
+8
+[line 1] Error at end: Expect expression.
+print (
+       ^

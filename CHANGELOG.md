@@ -5,6 +5,10 @@ All notable changes to Venus are listed here. The format is based on
 
 ## [Unreleased]
 
+### Changed
+
+- The REPL shows `...` and keeps reading while the code is not complete, such as inside a block. Two empty lines in a row discard the code.
+
 ## [0.4.5] - 2026-12-30
 
 The first step of editor support: errors while you type.

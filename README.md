@@ -89,6 +89,17 @@ Type an expression without `;` to see its value:
 3
 ```
 
+While the code is not complete, such as inside a block, the REPL shows `...` and keeps reading. Two empty
+lines in a row discard the code:
+
+```text
+> fun double(n) {
+...   return n * 2;
+... }
+> double(4)
+8
+```
+
 Or run a file:
 
 ```bash

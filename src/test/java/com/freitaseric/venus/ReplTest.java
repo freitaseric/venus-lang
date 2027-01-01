@@ -29,7 +29,7 @@ class ReplTest {
 
         assertEquals(0, process.waitFor());
         // Skip the banner and remove the prompts.
-        List<String> answers = output.stream().skip(1).map(line -> line.replaceFirst("^(> )+", "")).filter(line -> !line.isEmpty()).toList();
+        List<String> answers = output.stream().skip(1).map(line -> line.replaceFirst("^(> |\\.\\.\\. )+", "")).filter(line -> !line.isEmpty()).toList();
         assertEquals(Files.readAllLines(CASES.resolve(name + ".expected")), answers);
     }
 

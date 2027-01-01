@@ -59,15 +59,25 @@ public class Venus {
 
     private static void runPrompt() throws IOException {
         IO.println("Venus " + Version.VALUE + " (Press Ctrl + C to exit)");
+        String source = "";
         for (; ; ) {
-            String line = IO.readln("> ");
+            String line = IO.readln(source.isEmpty() ? "> " : "... ");
             if (line == null) break;
-            run(line, true);
+            // A second empty line in a row gives up on the incomplete code.
+            if (line.isEmpty() && source.endsWith("\n")) {
+                source = "";
+                continue;
+            }
+            source = source.isEmpty() ? line : source + "\n" + line;
             errors.clear();
+            if (!run(source, true)) source = "";
         }
+        // The input ended in the middle of the code.
+        if (!source.isEmpty()) printErrors();
     }
 
-    private static void run(String source, boolean repl) {
+    // Returns true if the REPL should read more lines, because the code is not complete yet.
+    private static boolean run(String source, boolean repl) {
         Scanner scanner = new Scanner(source);
         List<Token> tokens = scanner.scanTokens();
         Parser parser = new Parser(tokens, repl);
@@ -78,12 +88,14 @@ public class Venus {
         if (errors.isEmpty()) resolver.resolve(statements);
 
         if (!errors.isEmpty()) {
+            if (repl && errors.stream().allMatch(SyntaxError::incomplete)) return true;
             printErrors();
-            return;
+            return false;
         }
 
         interpreter.addLocals(resolver.locals);
         interpreter.interpret(statements);
+        return false;
     }
 
     static void runtimeError(RuntimeError error) {
