@@ -41,7 +41,7 @@ This changes the error output, so the `.expected` files change with it.
 
 - [x] Multiple lines: if the only error is at the end of the code, the REPL shows `...` and keeps reading.
 - [x] Math: `sqrt`, `floor`, `abs` and `random`.
-- [ ] Text: `len` and `substring`.
+- [x] Text: `len` and `substring`.
 
 ## Not planned
 

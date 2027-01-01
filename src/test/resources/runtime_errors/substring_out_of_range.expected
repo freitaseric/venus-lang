@@ -1,0 +1,4 @@
+substring positions must be whole numbers, with 0 <= start <= end <= len(text).
+[line 1]
+substring("abc", 2, 4);
+                     ^

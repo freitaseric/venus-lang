@@ -7,7 +7,7 @@ All notable changes to Venus are listed here. The format is based on
 
 ### Added
 
-- The native functions `sqrt`, `floor`, `abs` and `random`.
+- The native functions `sqrt`, `floor`, `abs`, `random`, `len` and `substring`.
 
 ### Changed
 

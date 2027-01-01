@@ -1,0 +1,7 @@
+print len("venus");
+print len("");
+print len("é🪐");
+print substring("venus", 0, 3);
+print substring("venus", 3, 5);
+print substring("venus", 5, 5) == "";
+print substring("a🪐b", 1, 2);

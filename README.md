@@ -131,6 +131,8 @@ and errors such as an unused local variable, while you type. For IntelliJ IDEA, 
 | `floor(x)`      | The largest whole number that is not greater than `x`.                          |
 | `abs(x)`        | `x` without its sign.                                                           |
 | `random()`      | A number from 0 up to, but not including, 1.                                    |
+| `len(text)`     | The number of characters in `text`.                                             |
+| `substring(text, start, end)` | The characters from position `start`, the first being 0, up to `end`, not included. |
 
 ## Syntax highlighting
 

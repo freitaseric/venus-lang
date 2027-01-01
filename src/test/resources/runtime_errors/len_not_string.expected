@@ -1,0 +1,4 @@
+len expects a string.
+[line 1]
+len(1);
+     ^
