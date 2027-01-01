@@ -127,6 +127,10 @@ and errors such as an unused local variable, while you type. For IntelliJ IDEA, 
 | `str(x)`        | `x` as the text `print` would show.                                             |
 | `num(text)`     | The number in `text`, such as `"-2.5"`, or `nil` when it is not one.            |
 | `input(prompt)` | A line typed after `prompt`, or `nil` at the end of the input.                  |
+| `sqrt(x)`       | The square root of `x`, or `NaN` when `x` is negative.                          |
+| `floor(x)`      | The largest whole number that is not greater than `x`.                          |
+| `abs(x)`        | `x` without its sign.                                                           |
+| `random()`      | A number from 0 up to, but not including, 1.                                    |
 
 ## Syntax highlighting
 

@@ -1,0 +1,2 @@
+// math only takes numbers
+sqrt("4");

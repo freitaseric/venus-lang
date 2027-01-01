@@ -5,6 +5,10 @@ All notable changes to Venus are listed here. The format is based on
 
 ## [Unreleased]
 
+### Added
+
+- The native functions `sqrt`, `floor`, `abs` and `random`.
+
 ### Changed
 
 - The REPL shows `...` and keeps reading while the code is not complete, such as inside a block. Two empty lines in a row discard the code.

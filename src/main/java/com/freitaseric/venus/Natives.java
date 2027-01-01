@@ -1,5 +1,7 @@
 package com.freitaseric.venus;
 
+import java.util.function.DoubleUnaryOperator;
+
 final class Natives {
     static void defineAll(Environment globals) {
         define(globals, new NativeFunction("clock", 0, _ -> (double) System.currentTimeMillis() / 1000.0));
@@ -13,10 +15,24 @@ final class Natives {
 
             throw new NativeError("prompt must be a string.");
         }));
+        define(globals, math("sqrt", Math::sqrt));
+        define(globals, math("floor", Math::floor));
+        define(globals, math("abs", Math::abs));
+        define(globals, new NativeFunction("random", 0, _ -> Math.random()));
     }
 
     private static void define(Environment globals, NativeFunction function) {
         globals.define(function.name(), function);
+    }
+
+    private static NativeFunction math(String name, DoubleUnaryOperator operator) {
+        return new NativeFunction(name, 1, arguments -> {
+            if (arguments.getFirst() instanceof Double number) {
+                return operator.applyAsDouble(number);
+            }
+
+            throw new NativeError(name + " expects a number.");
+        });
     }
 
     private static String typeName(Object value) {

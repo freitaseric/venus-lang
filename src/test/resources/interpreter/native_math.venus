@@ -1,0 +1,9 @@
+print sqrt(9);
+print sqrt(2);
+print sqrt(-1);
+print floor(2.7);
+print floor(-2.5);
+print abs(-3);
+print abs(3);
+var r = random();
+print r >= 0 and r < 1;

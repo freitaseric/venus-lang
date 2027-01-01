@@ -1,0 +1,4 @@
+sqrt expects a number.
+[line 2]
+sqrt("4");
+        ^
