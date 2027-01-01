@@ -1,5 +1,6 @@
 package com.freitaseric.venus;
 
+import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -17,12 +18,11 @@ public class Interpreter implements Expr.Visitor<Object>, Stmt.Visitor<Void> {
     static String stringify(Object object) {
         if (object == null) return "nil";
 
-        if (object instanceof Double) {
-            String text = object.toString();
-            if (text.endsWith(".0")) {
-                text = text.substring(0, text.length() - 2);
-            }
-            return text;
+        if (object instanceof Double number && Double.isFinite(number)) {
+            // BigDecimal has no negative zero.
+            if (number.equals(-0.0)) return "-0";
+            // Not Double.toString, which writes large and small numbers with an E.
+            return BigDecimal.valueOf(number).stripTrailingZeros().toPlainString();
         }
 
         return object.toString();

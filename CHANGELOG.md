@@ -5,6 +5,10 @@ All notable changes to Venus are listed here. The format is based on
 
 ## [Unreleased]
 
+### Changed
+
+- Large and small numbers print in full, such as `10000000000` instead of `1.0E10`.
+
 ## [0.4.6] - 2027-01-01
 
 Multiple lines in the REPL, and functions for numbers and text.

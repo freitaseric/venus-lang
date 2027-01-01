@@ -1,0 +1,9 @@
+print 10000000000;
+print 123456789.5;
+print 0.0000001;
+print -0;
+print 0;
+print 100;
+print sqrt(-1);
+print 1 / 0;
+print num(str(10000000000)) == 10000000000;

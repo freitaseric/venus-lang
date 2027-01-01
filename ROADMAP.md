@@ -43,7 +43,8 @@ This changes the error output, so the `.expected` files change with it.
 - [x] Math: `sqrt`, `floor`, `abs` and `random`.
 - [x] Text: `len` and `substring`.
 
-## Not planned
+## 0.4.7: what was left out
 
-- Arrow keys and history in the REPL: they need a dependency such as JLine, and `rlwrap venus` already works.
-- Large numbers print as `1.0E10`: cosmetic, and can go in any version.
+- [x] Large and small numbers: print them without `E`, as in `10000000000` instead of `1.0E10`.
+- [ ] Arrow keys and history in the REPL, with a dependency such as JLine. Check that it works in the native
+  executables first, as with LSP4J.
