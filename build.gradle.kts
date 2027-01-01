@@ -12,6 +12,9 @@ repositories {
 dependencies {
     // After changing this version, run tools/generate_lsp_metadata.py.
     implementation("org.eclipse.lsp4j:org.eclipse.lsp4j:1.0.0")
+    // Line editing in the REPL. The JNI provider works in the native executables.
+    implementation("org.jline:jline-reader:4.7.1")
+    implementation("org.jline:jline-terminal-jni:4.7.1")
 
     testImplementation(platform("org.junit:junit-bom:6.0.0"))
     testImplementation("org.junit.jupiter:junit-jupiter")
@@ -44,7 +47,7 @@ tasks.jar {
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
     from(listOf("LICENSE", "THIRD-PARTY.txt")) { into("META-INF") }
     manifest {
-        attributes("Main-Class" to application.mainClass)
+        attributes("Main-Class" to application.mainClass, "Enable-Native-Access" to "ALL-UNNAMED")
     }
 }
 

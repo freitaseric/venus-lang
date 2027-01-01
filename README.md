@@ -82,6 +82,8 @@ Start the REPL (`Ctrl+C` to exit):
 venus
 ```
 
+In a terminal, the arrow keys edit the line and go back to the previous ones.
+
 Type an expression without `;` to see its value:
 
 ```text

@@ -5,6 +5,10 @@ All notable changes to Venus are listed here. The format is based on
 
 ## [Unreleased]
 
+### Added
+
+- The arrow keys edit the line in the REPL and bring back previous lines.
+
 ### Changed
 
 - Large and small numbers print in full, such as `10000000000` instead of `1.0E10`.

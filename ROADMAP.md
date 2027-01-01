@@ -46,5 +46,6 @@ This changes the error output, so the `.expected` files change with it.
 ## 0.4.7: what was left out
 
 - [x] Large and small numbers: print them without `E`, as in `10000000000` instead of `1.0E10`.
-- [ ] Arrow keys and history in the REPL, with a dependency such as JLine. Check that it works in the native
-  executables first, as with LSP4J.
+- [x] Arrow keys and history in the REPL, with a dependency such as JLine. Check that it works in the native
+  executables first, as with LSP4J. Checked: JLine 4.7.1 with its JNI provider works in a
+  macOS arm64 executable, and needs `--enable-native-access=ALL-UNNAMED` in `native-image`.
